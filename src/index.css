@@ -386,3 +386,18 @@ img {
   white-space: normal;
 }
 
+@keyframes sliderCueBob {
+  0%, 100% {
+    transform: translateY(-4px);
+    opacity: 0.45;
+  }
+  50% {
+    transform: translateY(4px);
+    opacity: 1;
+  }
+}
+
+.slider-cue-dot {
+  animation: sliderCueBob 1.9s ease-in-out infinite;
+}
+

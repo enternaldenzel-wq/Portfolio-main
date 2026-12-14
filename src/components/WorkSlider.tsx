@@ -295,6 +295,77 @@ export const WorkSlider: React.FC<WorkSliderProps> = ({
         ))}
       </div>
 
+      {/* Middle-right drag / scroll indicator */}
+      <div
+        onPointerDown={(e) => e.stopPropagation()}
+        onPointerUp={(e) => e.stopPropagation()}
+        onPointerEnter={() => onHoverCard(false)}
+        onPointerLeave={() => onHoverCard(true)}
+        className="fixed right-[14px] top-1/2 z-30 flex -translate-y-1/2 flex-col items-center gap-[8px] rounded-[2px] border border-[#ed1d30]/30 bg-[#0b0b0b]/85 px-[7px] py-[10px] text-[#ed1d30] backdrop-blur-sm md:right-[20px]"
+        aria-label="Drag or scroll vertically to browse projects"
+      >
+        <button
+          type="button"
+          aria-label="Previous project"
+          onClick={() => {
+            targetRef.current = Math.round(targetRef.current) - 1;
+          }}
+          className="cursor-pointer p-[2px] opacity-75 transition-opacity hover:opacity-100"
+        >
+          <svg
+            width="10"
+            height="6"
+            viewBox="0 0 10 6"
+            fill="none"
+            aria-hidden="true"
+          >
+            <path
+              d="M1 5L5 1L9 5"
+              stroke="currentColor"
+              strokeWidth="1.4"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+            />
+          </svg>
+        </button>
+
+        <div
+          className="relative flex h-[28px] w-[14px] items-center justify-center rounded-full border border-[#ed1d30]/55"
+          aria-hidden="true"
+        >
+          <span className="slider-cue-dot block h-[6px] w-[2px] rounded-full bg-[#ed1d30]" />
+        </div>
+
+        <button
+          type="button"
+          aria-label="Next project"
+          onClick={() => {
+            targetRef.current = Math.round(targetRef.current) + 1;
+          }}
+          className="cursor-pointer p-[2px] opacity-75 transition-opacity hover:opacity-100"
+        >
+          <svg
+            width="10"
+            height="6"
+            viewBox="0 0 10 6"
+            fill="none"
+            aria-hidden="true"
+          >
+            <path
+              d="M1 1L5 5L9 1"
+              stroke="currentColor"
+              strokeWidth="1.4"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+            />
+          </svg>
+        </button>
+
+        <span className="mono text-[8px] tracking-[0.14em] text-[#ed1d30]/75 [writing-mode:vertical-rl]">
+          DRAG / SCROLL
+        </span>
+      </div>
+
       {/* Scrolling pager (bars + active number) */}
       <div
         className="blend pager pointer-events-none"
