@@ -2,16 +2,20 @@ import React, { useState } from "react";
 import { motion } from "framer-motion";
 
 const EMAIL = "enternaldenzel@gmail.com";
+const FORMSUBMIT_ENDPOINT = `https://formsubmit.co/ajax/${EMAIL}`;
 
 export const ConnectView: React.FC = () => {
   const [copied, setCopied] = useState(false);
   const [submitted, setSubmitted] = useState(false);
+  const [sending, setSending] = useState(false);
+  const [error, setError] = useState<string | null>(null);
   const [form, setForm] = useState({
     name: "",
     email: "",
     company: "",
     type: "UI/UX & Web Design",
     message: "",
+    honey: "",
   });
 
   const handleCopy = async () => {
@@ -24,9 +28,44 @@ export const ConnectView: React.FC = () => {
     }
   };
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    setSubmitted(true);
+    if (sending) return;
+    setSending(true);
+    setError(null);
+
+    try {
+      const res = await fetch(FORMSUBMIT_ENDPOINT, {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Accept: "application/json",
+        },
+        body: JSON.stringify({
+          name: form.name,
+          email: form.email,
+          company: form.company || "Not specified",
+          scope: form.type || "General inquiry",
+          message: form.message,
+          _subject: `Portfolio Inquiry: ${form.type || "Project"} — ${form.name}`,
+          _replyto: form.email,
+          _template: "table",
+          _honey: form.honey,
+        }),
+      });
+
+      const data = await res.json().catch(() => null);
+      if (!res.ok || (data && data.success === "false")) {
+        throw new Error(data?.message || "Failed to send message");
+      }
+      setSubmitted(true);
+    } catch {
+      setError(
+        `Couldn't send automatically right now. Please email ${EMAIL} directly.`
+      );
+    } finally {
+      setSending(false);
+    }
   };
 
   return (
@@ -114,12 +153,14 @@ export const ConnectView: React.FC = () => {
                   type="button"
                   onClick={() => {
                     setSubmitted(false);
+                    setError(null);
                     setForm({
                       name: "",
                       email: "",
                       company: "",
                       type: "UI/UX & Web Design",
                       message: "",
+                      honey: "",
                     });
                   }}
                   className="mt-[24px] inline-flex h-[40px] items-center rounded-[2px] bg-[#ed1d30] px-[18px] mono text-[#0b0b0b] transition-opacity hover:opacity-85"
@@ -129,6 +170,16 @@ export const ConnectView: React.FC = () => {
               </div>
             ) : (
               <form onSubmit={handleSubmit} className="space-y-[16px]">
+                <input
+                  type="text"
+                  name="_honey"
+                  tabIndex={-1}
+                  autoComplete="off"
+                  value={form.honey}
+                  onChange={(e) => setForm({ ...form, honey: e.target.value })}
+                  className="hidden"
+                  aria-hidden="true"
+                />
                 <div className="grid grid-cols-1 gap-[16px] sm:grid-cols-2">
                   <input
                     type="text"
@@ -179,11 +230,26 @@ export const ConnectView: React.FC = () => {
                   className="h-[130px] w-full resize-none border border-[#ed1d30]/25 bg-transparent p-[14px] mono text-[12px] leading-[1.5] text-[#ed1d30] placeholder:text-[#ed1d30]/45 focus:border-[#ed1d30] focus:outline-none"
                 />
 
+                {error && (
+                  <p className="mono whitespace-normal leading-[1.5] text-[#ed1d30]">
+                    {error}{" "}
+                    <a
+                      href={`mailto:${EMAIL}?subject=${encodeURIComponent(
+                        `Portfolio Inquiry: ${form.type} — ${form.name}`
+                      )}&body=${encodeURIComponent(form.message)}`}
+                      className="underline"
+                    >
+                      Open mail app ↗
+                    </a>
+                  </p>
+                )}
+
                 <button
                   type="submit"
-                  className="inline-flex h-[48px] w-full items-center justify-center rounded-[2px] bg-[#ed1d30] h3 text-[#0b0b0b] transition-opacity hover:opacity-85 sm:w-auto sm:px-[36px]"
+                  disabled={sending}
+                  className="inline-flex h-[48px] w-full items-center justify-center rounded-[2px] bg-[#ed1d30] h3 text-[#0b0b0b] transition-opacity hover:opacity-85 disabled:cursor-wait disabled:opacity-50 sm:w-auto sm:px-[36px]"
                 >
-                  Send Inquiry →
+                  {sending ? "Sending..." : "Send Inquiry →"}
                 </button>
               </form>
             )}
