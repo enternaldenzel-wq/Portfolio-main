@@ -33,15 +33,15 @@
 
 ## Interview Briefs (Unpaid Exercises — Company Names Redacted for Confidentiality)
 
-### 3. The Silver King Club (Interview Brief · Luxury Hospitality · 2025)
+### 3. The Silver King Club (Interview Brief · Luxury Hospitality · 2026)
 - **Summary:** Created a standalone Bahamian beach club & marina sub-brand from scratch in 5 days using Figma, Illustrator, and Photoshop — delivering a primary tarpon crest identity system (Heritage Green #1F3F27, Crisp Canvas #F2F1EF, Weathered Mahogany #542E29, Flats Sage #53795D; The Seasons & Libre Baskerville), a 1440px desktop landing page, an 8' x 4' site hoarding, embossed US 3.5" x 2" business cards, and an embroidered clubhouse cap.
 - **Outcome:** Ranked top of the hiring list following the in-person final interview at [Redacted] (role later placed on hold for internal business reasons).
 
-### 4. THIS IS MIGRAINE. (Interview Brief · Healthcare / Awareness · 2025)
+### 4. THIS IS MIGRAINE. (Interview Brief · Healthcare / Awareness · 2026)
 - **Summary:** Designed a responsive UK public-awareness landing page (Desktop 1440px & Mobile 390px) for the fictional Northline Health Foundation within a 2–3 hour timed exercise in Figma, using a low-glare WCAG AA navy-to-blue palette and a 7-portrait '1 in 7' optical-refraction hero.
 - **Outcome:** Reached the final two candidates at [Redacted].
 
-### 5. The Hitchhiker's Guide (Interview Brief · Theatre & Interactive Web · 2025)
+### 5. The Hitchhiker's Guide (Interview Brief · Theatre & Interactive Web · 2026)
 - **Summary:** Designed a desktop homepage prototype for The Hitchhiker's Guide to the Galaxy West End run at Riverside Studios in 9 days from limited briefing-stage assets, using paper wireframes, Figma, Photoshop, and custom After Effects motion assets in a weathered retro-hardware and green phosphor CRT aesthetic.
 - **Outcome:** Completed two interview stages and reached the final candidate group at [Redacted].
 

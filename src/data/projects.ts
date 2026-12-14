@@ -205,7 +205,7 @@ export const PROJECTS: ProjectItem[] = [
     title: "The Silver King Club",
     type: "INTERVIEW BRIEF",
     industry: "Luxury Hospitality",
-    year: "2025",
+    year: "2026",
     summary:
       "Standalone Bahamian beach club & marina sub-brand — primary tarpon identity system, 1440px landing page, 8' × 4' site hoarding, embossed business cards, and embroidered cap completed in 5 days.",
     note: "Design test brief for [Redacted] (unpaid concept).",
@@ -226,7 +226,7 @@ export const PROJECTS: ProjectItem[] = [
     title: "THIS IS MIGRAINE.",
     type: "INTERVIEW BRIEF",
     industry: "Healthcare / Awareness",
-    year: "2025",
+    year: "2026",
     summary:
       "Responsive UK public-awareness landing page (Desktop 1440px & Mobile 390px) for the fictional Northline Health Foundation — designed in 2–3 hours in Figma with WCAG AA contrast and calm visual pacing.",
     note: "Timed interview exercise for [Redacted] (unpaid concept).",
@@ -246,7 +246,7 @@ export const PROJECTS: ProjectItem[] = [
     title: "The Hitchhiker's Guide",
     type: "INTERVIEW BRIEF",
     industry: "Theatre & Interactive Web",
-    year: "2025",
+    year: "2026",
     summary:
       "Desktop homepage prototype for The Hitchhiker's Guide to the Galaxy West End run at Riverside Studios — built in 9 days from limited briefing-stage assets using Figma, Photoshop, and After Effects.",
     note: "Second-stage creative challenge for [Redacted] (unpaid concept).",
