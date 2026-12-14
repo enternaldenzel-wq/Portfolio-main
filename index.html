@@ -119,8 +119,9 @@
   </head>
 
   <body>
-    <div id="root">
-      <!-- Static semantic content replaced automatically when React mounts; ensures non-JS AI crawlers & search bots can read the full portfolio -->
+    <div id="root"></div>
+    <noscript>
+      <!-- Static semantic fallback for non-JS AI crawlers, search bots & no-JS browsers (never flashes for JS visitors) -->
       <main style="background:#0b0b0b;color:#ed1d30;font-family:Inter,sans-serif;padding:32px;max-width:900px;margin:0 auto;">
         <h1>Denzel Nwankwo — UI/UX Designer &amp; Engineer</h1>
         <p>London-based UI/UX Designer &amp; Engineer bridging brand identity, responsive web systems, and front-end code. MSc Digital Design &amp; Branding (Merit), Brunel University London.</p>
@@ -140,7 +141,7 @@
           <p>Email: <a href="mailto:enternaldenzel@gmail.com">enternaldenzel@gmail.com</a> · <a href="https://www.linkedin.com/in/dnwankwo">LinkedIn</a> · <a href="https://github.com/dnwankwo">GitHub</a> · <a href="/Denzel_Nwankwo_Digital_Designer_CV.pdf">Download CV (PDF)</a> · <a href="/llms.txt">AI / LLM Summary</a></p>
         </section>
       </main>
-    </div>
+    </noscript>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
