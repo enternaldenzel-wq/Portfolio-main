@@ -2,7 +2,8 @@ import React, { useState } from "react";
 import { motion } from "framer-motion";
 
 const EMAIL = "enternaldenzel@gmail.com";
-const FORMSUBMIT_ENDPOINT = `https://formsubmit.co/ajax/${EMAIL}`;
+const WEB3FORMS_ENDPOINT = "https://api.web3forms.com/submit";
+const WEB3FORMS_KEY = "1f99933e-5d2b-4bfd-808d-4d5e26a44547";
 
 export const ConnectView: React.FC = () => {
   const [copied, setCopied] = useState(false);
@@ -35,27 +36,28 @@ export const ConnectView: React.FC = () => {
     setError(null);
 
     try {
-      const res = await fetch(FORMSUBMIT_ENDPOINT, {
+      const res = await fetch(WEB3FORMS_ENDPOINT, {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
           Accept: "application/json",
         },
         body: JSON.stringify({
+          access_key: WEB3FORMS_KEY,
+          subject: `Portfolio Inquiry: ${form.type || "Project"} — ${form.name}`,
+          from_name: form.name,
+          replyto: form.email,
           name: form.name,
           email: form.email,
           company: form.company || "Not specified",
           scope: form.type || "General inquiry",
           message: form.message,
-          _subject: `Portfolio Inquiry: ${form.type || "Project"} — ${form.name}`,
-          _replyto: form.email,
-          _template: "table",
-          _honey: form.honey,
+          botcheck: Boolean(form.honey),
         }),
       });
 
       const data = await res.json().catch(() => null);
-      if (!res.ok || (data && data.success === "false")) {
+      if (!res.ok || !data?.success) {
         throw new Error(data?.message || "Failed to send message");
       }
       setSubmitted(true);
@@ -172,7 +174,7 @@ export const ConnectView: React.FC = () => {
               <form onSubmit={handleSubmit} className="space-y-[16px]">
                 <input
                   type="text"
-                  name="_honey"
+                  name="botcheck"
                   tabIndex={-1}
                   autoComplete="off"
                   value={form.honey}
