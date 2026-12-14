@@ -12,13 +12,6 @@ dist
 dist-ssr
 *.local
 
-# Media Assets (Large RAW files / Backups)
-*.MXF
-*.zip
-src/assets/**/*.MXF
-src/assets/**/*.zip
-src/assets/The Sauce/Deliverables/the_sauce_final.mp4
-
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json

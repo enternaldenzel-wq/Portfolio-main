@@ -1,0 +1,51 @@
+# Denzel Nwankwo — UI/UX Designer & Engineer (London, UK)
+
+> London-based UI/UX Designer & Engineer bridging brand identity, responsive web systems, and front-end code. Open to UI/UX Designer & Engineer roles in London, design system contracts, and end-to-end product builds.
+
+## Profile
+- **Name:** Denzel Nwankwo
+- **Role:** UI/UX Designer & Engineer
+- **Location:** London, United Kingdom
+- **Education:** MSc Digital Design & Branding (Merit), Brunel University London
+- **Email:** enternaldenzel@gmail.com
+- **LinkedIn:** https://www.linkedin.com/in/dnwankwo
+- **GitHub:** https://github.com/dnwankwo
+- **CV (PDF):** /Denzel_Nwankwo_Digital_Designer_CV.pdf
+
+## Capabilities
+- **Design:** UI/UX Design, Design Systems, Wireframing & Prototyping, Brand Identity, Digital Illustration, Responsive Web Design
+- **Engineering:** React & Next.js, Tailwind CSS, HTML / CSS / JavaScript, WordPress, Framer, Stripe Workflows, Shopify
+- **Tools & Motion:** Figma, Photoshop / Illustrator / InDesign, After Effects & Premiere Pro
+
+## Client Case Studies
+
+### 1. Anubis Fitness (Client · Fitness & Web · 2025)
+- **Role:** Lead UI/UX Designer & Front-End Engineer (reporting to the gym owner)
+- **Summary:** Rebuilt the website and online membership sign-up experience for an independent Stanmore gym, turning a generic template with no online signup into a custom dark-industrial brand site with Stripe-connected WordPress memberships.
+- **Impact:** +30% active memberships (~140 members) in two months; -20% bounce rate in the first month (Google Analytics); resolved a Stripe-to-WordPress member ID sync bug so paid members activated reliably.
+- **Services:** Web Design, Front-End Code, WordPress, React, Stripe
+
+### 2. Saddington Baynes (Client · Creative Studio · Oct 2025 – Jan 2026)
+- **Role:** Web & Digital Designer (Contract — design & Framer build)
+- **Summary:** Designed and built 6 responsive production pages and a 6-module reusable component library in Framer for a London healthcare and pharma creative production studio during its brand relaunch.
+- **Impact:** 6 production pages launched; 6 reusable template modules shipped; introduced a horizontal-scroll project gallery adopted as the studio's new standard for 3D and CGI work.
+- **Services:** Web Design, Framer, Figma, Design Systems
+
+## Interview Briefs (Unpaid Exercises — Company Names Redacted for Confidentiality)
+
+### 3. The Silver King Club (Interview Brief · Luxury Hospitality · 2025)
+- **Summary:** Created a standalone Bahamian beach club & marina sub-brand from scratch in 5 days using Figma, Illustrator, and Photoshop — delivering a primary tarpon crest identity system (Heritage Green #1F3F27, Crisp Canvas #F2F1EF, Weathered Mahogany #542E29, Flats Sage #53795D; The Seasons & Libre Baskerville), a 1440px desktop landing page, an 8' x 4' site hoarding, embossed US 3.5" x 2" business cards, and an embroidered clubhouse cap.
+- **Outcome:** Ranked top of the hiring list following the in-person final interview at [Redacted] (role later placed on hold for internal business reasons).
+
+### 4. THIS IS MIGRAINE. (Interview Brief · Healthcare / Awareness · 2025)
+- **Summary:** Designed a responsive UK public-awareness landing page (Desktop 1440px & Mobile 390px) for the fictional Northline Health Foundation within a 2–3 hour timed exercise in Figma, using a low-glare WCAG AA navy-to-blue palette and a 7-portrait '1 in 7' optical-refraction hero.
+- **Outcome:** Reached the final two candidates at [Redacted].
+
+### 5. The Hitchhiker's Guide (Interview Brief · Theatre & Interactive Web · 2025)
+- **Summary:** Designed a desktop homepage prototype for The Hitchhiker's Guide to the Galaxy West End run at Riverside Studios in 9 days from limited briefing-stage assets, using paper wireframes, Figma, Photoshop, and custom After Effects motion assets in a weathered retro-hardware and green phosphor CRT aesthetic.
+- **Outcome:** Completed two interview stages and reached the final candidate group at [Redacted].
+
+## Archive
+
+### 6. Selected Brand & Visuals (Archive · Music, Sport & Fashion · 2020–2025)
+- **Summary:** Curated 18-piece archive of brand identities (NICOLE Est. London, Yarimi University), e-commerce and automotive web UI concepts (Adidas Yeezy 500, Oculus Rift, Porsche Taycan, Hyundai Ioniq 5), motorsport poster design (Max Verstappen F1), and fashion lookbook photography (Percy London).

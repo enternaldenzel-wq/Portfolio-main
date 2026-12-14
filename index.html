@@ -1,28 +1,146 @@
 <!doctype html>
 <html lang="en">
-
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <!-- TODO: Set the document title to the name of your application -->
-    <title>DENZEL NWANKWO | Portfolio</title>
-    <meta name="description" content="Personal portfolio of Denzel Nwankwo - Digital & Brand Designer based in London, UK." />
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Denzel Nwankwo — Digital Designer &amp; Engineer</title>
+    <meta
+      name="description"
+      content="Portfolio of Denzel Nwankwo — London-based UI/UX Designer & Engineer bridging brand identity, responsive web systems, and front-end code."
+    />
     <meta name="author" content="Denzel Nwankwo" />
-    <link rel="icon" type="image/png" href="/logo.png" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+    <meta name="theme-color" content="#0b0b0b" />
 
-    <meta property="og:title" content="DENZEL NWANKWO | Portfolio" />
-    <meta property="og:description" content="A cinematic, high-fidelity Showcase of Denzel Nwankwo's work in Design and Production." />
+    <!-- Open Graph / Social / AI Preview Metadata -->
     <meta property="og:type" content="website" />
-    <meta property="og:image" content="/og-image.png" />
-
+    <meta property="og:title" content="Denzel Nwankwo — UI/UX Designer &amp; Engineer" />
+    <meta
+      property="og:description"
+      content="London-based UI/UX Designer & Engineer bridging brand identity, responsive web systems, and front-end code. Client work for Anubis Fitness & Saddington Baynes, plus brand & UI case studies."
+    />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:site" content="@denzel" />
-    <meta name="twitter:image" content="/og-image.png" />
-</head>
+    <meta name="twitter:title" content="Denzel Nwankwo — UI/UX Designer &amp; Engineer" />
+    <meta
+      name="twitter:description"
+      content="London-based UI/UX Designer & Engineer bridging brand identity, responsive web systems, and front-end code."
+    />
 
-<body>
-  <div id="root"></div>
-  <script type="module" src="/src/main.tsx"></script>
-</body>
+    <!-- Favicon & LLM-Readable Summary -->
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" href="/favicon.png" />
+    <link rel="alternate" type="text/plain" href="/llms.txt" title="LLM-readable portfolio summary" />
 
+    <!-- Structured Data (JSON-LD) for Search Engines & AI Crawlers -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ProfilePage",
+        "mainEntity": {
+          "@type": "Person",
+          "name": "Denzel Nwankwo",
+          "jobTitle": "UI/UX Designer & Engineer",
+          "description": "London-based UI/UX Designer & Engineer bridging brand identity, responsive web systems, and front-end code.",
+          "email": "mailto:enternaldenzel@gmail.com",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "London",
+            "addressCountry": "GB"
+          },
+          "alumniOf": {
+            "@type": "CollegeOrUniversity",
+            "name": "Brunel University London"
+          },
+          "sameAs": [
+            "https://www.linkedin.com/in/dnwankwo",
+            "https://github.com/dnwankwo"
+          ],
+          "knowsAbout": [
+            "UI/UX Design",
+            "Design Systems",
+            "Brand Identity",
+            "Responsive Web Design",
+            "React",
+            "Next.js",
+            "Tailwind CSS",
+            "Framer",
+            "WordPress",
+            "Figma"
+          ]
+        },
+        "hasPart": [
+          {
+            "@type": "CreativeWork",
+            "name": "Anubis Fitness",
+            "genre": "Client · Fitness & Web",
+            "description": "Website redesign and Stripe-connected WordPress membership signup for a Stanmore gym (+30% active memberships in two months, -20% bounce rate)."
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Saddington Baynes",
+            "genre": "Client · Creative Studio",
+            "description": "6 responsive Framer pages, 6-module component library, and horizontal-scroll project gallery for a London healthcare & pharma creative production studio."
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "The Silver King Club",
+            "genre": "Interview Brief · Luxury Hospitality",
+            "description": "Unpaid interview design test: Bahamian beach club & marina sub-brand identity, 1440px landing page, 8' x 4' site hoarding, embossed business cards, and cap completed in 5 days."
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "THIS IS MIGRAINE.",
+            "genre": "Interview Brief · Healthcare / Awareness",
+            "description": "Unpaid timed interview exercise (2-3h in Figma): responsive UK migraine public-awareness campaign landing page (Desktop 1440px & Mobile 390px) with WCAG AA low-glare palette."
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "The Hitchhiker's Guide",
+            "genre": "Interview Brief · Theatre & Interactive Web",
+            "description": "Unpaid interview creative challenge (9 days): retro-hardware and green phosphor CRT desktop homepage prototype in Figma, Photoshop, and After Effects."
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Selected Brand & Visuals",
+            "genre": "Archive · Music, Sport & Fashion",
+            "description": "18-piece archive of brand identities, web UI concepts, motorsport posters, and fashion lookbook photography."
+          }
+        ]
+      }
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <div id="root">
+      <!-- Static semantic content replaced automatically when React mounts; ensures non-JS AI crawlers & search bots can read the full portfolio -->
+      <main style="background:#0b0b0b;color:#ed1d30;font-family:Inter,sans-serif;padding:32px;max-width:900px;margin:0 auto;">
+        <h1>Denzel Nwankwo — UI/UX Designer &amp; Engineer</h1>
+        <p>London-based UI/UX Designer &amp; Engineer bridging brand identity, responsive web systems, and front-end code. MSc Digital Design &amp; Branding (Merit), Brunel University London.</p>
+        <section>
+          <h2>Selected Work</h2>
+          <ul>
+            <li><strong>Anubis Fitness (Client · Fitness &amp; Web):</strong> Website redesign and Stripe-connected WordPress membership signup (+30% active memberships in 2 months, -20% bounce rate).</li>
+            <li><strong>Saddington Baynes (Client · Creative Studio):</strong> 6 responsive Framer pages, 6 reusable template modules, and a horizontal-scroll project gallery for a London healthcare &amp; pharma studio.</li>
+            <li><strong>The Silver King Club (Interview Brief · Luxury Hospitality):</strong> Unpaid 5-day design test — Bahamian beach club &amp; marina brand identity, 1440px landing page, 8' × 4' hoarding, embossed business cards, and cap. Ranked top of hiring list at [Redacted].</li>
+            <li><strong>THIS IS MIGRAINE. (Interview Brief · Healthcare / Awareness):</strong> Unpaid 2–3 hour timed Figma exercise — responsive Desktop (1440px) &amp; Mobile (390px) UK awareness landing page with WCAG AA contrast. Reached final two candidates at [Redacted].</li>
+            <li><strong>The Hitchhiker's Guide (Interview Brief · Theatre &amp; Interactive Web):</strong> Unpaid 9-day creative challenge — retro-hardware &amp; CRT desktop homepage prototype in Figma, Photoshop, and After Effects. Reached final candidate group at [Redacted].</li>
+            <li><strong>Selected Brand &amp; Visuals (Archive · Music, Sport &amp; Fashion):</strong> 18-piece archive of brand identities, UI concepts, posters, and fashion lookbooks.</li>
+          </ul>
+        </section>
+        <section>
+          <h2>Contact</h2>
+          <p>Email: <a href="mailto:enternaldenzel@gmail.com">enternaldenzel@gmail.com</a> · <a href="https://www.linkedin.com/in/dnwankwo">LinkedIn</a> · <a href="https://github.com/dnwankwo">GitHub</a> · <a href="/Denzel_Nwankwo_Digital_Designer_CV.pdf">Download CV (PDF)</a> · <a href="/llms.txt">AI / LLM Summary</a></p>
+        </section>
+      </main>
+    </div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
 </html>

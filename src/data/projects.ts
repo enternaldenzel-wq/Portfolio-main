@@ -1,496 +1,296 @@
-import projectFancast from "@/assets/FanCast_ScreenGrabs/Hero.jpg";
-import fancastProblem from "@/assets/FanCast_ScreenGrabs/Problem_Statement.jpg";
-import fancastResearch from "@/assets/FanCast_ScreenGrabs/Quantitative_Research.jpg";
-import fancastPersona from "@/assets/FanCast_ScreenGrabs/User_Persona.jpg";
-import fancastSketches from "@/assets/FanCast_ScreenGrabs/Sketches.jpg";
-import fancastTaskflows from "@/assets/FanCast_ScreenGrabs/Taskflows.jpg";
-import fancastHome from "@/assets/FanCast_ScreenGrabs/Hifi_-_Digi_-_Home_Screen_-_Iteration_1.png";
-import fancastMainStream from "@/assets/FanCast_ScreenGrabs/Hifi_-_Digi_-_Main_Screen_-_Iteration_1.png";
-import fancastSignUp from "@/assets/FanCast_ScreenGrabs/Hi-Fi_-_Sign_Up_Screen_-_Iteration_1.png";
+import projectUrban from "@/assets/project-urban.jpg";
 import projectRose from "@/assets/project-rose.png";
-import roseOffline from "@/assets/Rose Studio/Stream is offline.png";
-import roseBanner from "@/assets/Rose Studio/Mixed by rose kick banner.png";
-import roseStreamPaused from "@/assets/Rose Studio/stream is paused.gif";
-import roseStringer from "@/assets/Rose Studio/Stringer.gif";
-import projectUrban from "@/assets/Urban Youth/Urban_Youth_BrandGuide_LinesUrban_Youth.jpg";
-import urbanIntro from "@/assets/Urban Youth/Urban_Youth_BrandGuide_LinesIntroduction.jpg";
-import urbanLogo from "@/assets/Urban Youth/Urban_Youth_BrandGuide_LinesPrimary_Logo.jpg";
-import urbanIcon from "@/assets/Urban Youth/Urban_Youth_BrandGuide_LinesIcon_Logo.jpg";
-import urbanPalette from "@/assets/Urban Youth/Urban_Youth_BrandGuide_LinesColour_Palette.jpg";
-import urbanPairing from "@/assets/Urban Youth/Urban_Youth_BrandGuide_LinesColour_Pairing.jpg";
-import urbanDonts from "@/assets/Urban Youth/Urban_Youth_BrandGuide_LinesDon'ts.jpg";
-import urbanTypo from "@/assets/Urban Youth/Urban_Youth_BrandGuide_LinesTypography.jpg";
-import urbanTypoKelsi from "@/assets/Urban Youth/Urban_Youth_BrandGuide_LinesTypography_-_Kelsi.jpg";
-import urbanPosters from "@/assets/Urban Youth/Posters_Under_The_Bridge.png";
-import urbanPexels1 from "@/assets/Urban Youth/pexels-cottonbro-4836047.jpg";
-import urbanPexels2 from "@/assets/Urban Youth/pexels-cottonbro-4841967.jpg";
-import urbanPexels3 from "@/assets/Urban Youth/pexels-cottonbro-4841968.jpg";
-import projectSauce from "@/assets/The Sauce/ilovepdf_pages-to-jpg (1)/ilovepdf_pages-to-jpg (1)/the_sauce_01.jpg";
-import ts01 from "@/assets/The Sauce/ilovepdf_pages-to-jpg (1)/ilovepdf_pages-to-jpg (1)/the_sauce_01.jpg";
-import ts02 from "@/assets/The Sauce/ilovepdf_pages-to-jpg (1)/ilovepdf_pages-to-jpg (1)/the_sauce_02.jpg";
-import ts03 from "@/assets/The Sauce/ilovepdf_pages-to-jpg (1)/ilovepdf_pages-to-jpg (1)/the_sauce_03.jpg";
-import ts04 from "@/assets/The Sauce/ilovepdf_pages-to-jpg (1)/ilovepdf_pages-to-jpg (1)/the_sauce_04.jpg";
-import ts05 from "@/assets/The Sauce/ilovepdf_pages-to-jpg (1)/ilovepdf_pages-to-jpg (1)/the_sauce_05.jpg";
-import ts06 from "@/assets/The Sauce/ilovepdf_pages-to-jpg (1)/ilovepdf_pages-to-jpg (1)/the_sauce_06.jpg";
-import ts07 from "@/assets/The Sauce/ilovepdf_pages-to-jpg (1)/ilovepdf_pages-to-jpg (1)/the_sauce_07.jpg";
-import ts08 from "@/assets/The Sauce/ilovepdf_pages-to-jpg (1)/ilovepdf_pages-to-jpg (1)/the_sauce_08.jpg";
-import ts09 from "@/assets/The Sauce/ilovepdf_pages-to-jpg (1)/ilovepdf_pages-to-jpg (1)/the_sauce_09.jpg";
-import ts10 from "@/assets/The Sauce/ilovepdf_pages-to-jpg (1)/ilovepdf_pages-to-jpg (1)/the_sauce_10.jpg";
-import ts11 from "@/assets/The Sauce/ilovepdf_pages-to-jpg (1)/ilovepdf_pages-to-jpg (1)/the_sauce_11.jpg";
-import ts12 from "@/assets/The Sauce/ilovepdf_pages-to-jpg (1)/ilovepdf_pages-to-jpg (1)/the_sauce_12.jpg";
-import ts13 from "@/assets/The Sauce/ilovepdf_pages-to-jpg (1)/ilovepdf_pages-to-jpg (1)/the_sauce_13.jpg";
-import ts14 from "@/assets/The Sauce/ilovepdf_pages-to-jpg (1)/ilovepdf_pages-to-jpg (1)/the_sauce_14.jpg";
-import ts15 from "@/assets/The Sauce/ilovepdf_pages-to-jpg (1)/ilovepdf_pages-to-jpg (1)/the_sauce_15.jpg";
-import ts16 from "@/assets/The Sauce/ilovepdf_pages-to-jpg (1)/ilovepdf_pages-to-jpg (1)/the_sauce_16.jpg";
-import ts17 from "@/assets/The Sauce/ilovepdf_pages-to-jpg (1)/ilovepdf_pages-to-jpg (1)/the_sauce_17.jpg";
-import ts18 from "@/assets/The Sauce/ilovepdf_pages-to-jpg (1)/ilovepdf_pages-to-jpg (1)/the_sauce_18.jpg";
-import ts19 from "@/assets/The Sauce/ilovepdf_pages-to-jpg (1)/ilovepdf_pages-to-jpg (1)/the_sauce_19.jpg";
-import ts20 from "@/assets/The Sauce/ilovepdf_pages-to-jpg (1)/ilovepdf_pages-to-jpg (1)/the_sauce_20.jpg";
-import ts21 from "@/assets/The Sauce/ilovepdf_pages-to-jpg (1)/ilovepdf_pages-to-jpg (1)/the_sauce_21.jpg";
-import ts22 from "@/assets/The Sauce/ilovepdf_pages-to-jpg (1)/ilovepdf_pages-to-jpg (1)/the_sauce_22.jpg";
-// The Sauce video deliverable hosted via YouTube to comply with size limits
-import projectPillatea from "@/assets/PillaTea_ScreenGrabs/PillaTea_Brand_Presentation-01.png";
-import pt02 from "@/assets/PillaTea_ScreenGrabs/PillaTea_Brand_Presentation-02.png";
-import pt03 from "@/assets/PillaTea_ScreenGrabs/PillaTea_Brand_Presentation-03.png";
-import pt04 from "@/assets/PillaTea_ScreenGrabs/PillaTea_Brand_Presentation-04.png";
-import pt05 from "@/assets/PillaTea_ScreenGrabs/PillaTea_Brand_Presentation-05.png";
-import pt06 from "@/assets/PillaTea_ScreenGrabs/PillaTea_Brand_Presentation-06.png";
-import pt07 from "@/assets/PillaTea_ScreenGrabs/PillaTea_Brand_Presentation-07.png";
-import pt08 from "@/assets/PillaTea_ScreenGrabs/PillaTea_Brand_Presentation-08.png";
-import pt09 from "@/assets/PillaTea_ScreenGrabs/PillaTea_Brand_Presentation-09.png";
-import pt10 from "@/assets/PillaTea_ScreenGrabs/PillaTea_Brand_Presentation-10.png";
-import pt11 from "@/assets/PillaTea_ScreenGrabs/PillaTea_Brand_Presentation-11.png";
-import pt12 from "@/assets/PillaTea_ScreenGrabs/PillaTea_Brand_Presentation-12.png";
-import pt13 from "@/assets/PillaTea_ScreenGrabs/PillaTea_Brand_Presentation-13.png";
-import pt14 from "@/assets/PillaTea_ScreenGrabs/PillaTea_Brand_Presentation-14.png";
-import pt15 from "@/assets/PillaTea_ScreenGrabs/PillaTea_Brand_Presentation-15.png";
-import pt16 from "@/assets/PillaTea_ScreenGrabs/PillaTea_Brand_Presentation-16.png";
-import pt17 from "@/assets/PillaTea_ScreenGrabs/PillaTea_Brand_Presentation-17.png";
-import pt18 from "@/assets/PillaTea_ScreenGrabs/PillaTea_Brand_Presentation-18.png";
-import pt19 from "@/assets/PillaTea_ScreenGrabs/PillaTea_Brand_Presentation-19.png";
-import projectSaddington from "@/assets/project-saddington.png";
-import sbOld1 from "@/assets/Saddington Baynes/Old Design/Screenshot 2025-12-12 082035.png";
-import sbOld2 from "@/assets/Saddington Baynes/Old Design/Screenshot 2025-12-12 082050.png";
-import sbOld3 from "@/assets/Saddington Baynes/Old Design/Screenshot 2025-12-12 082414.png";
-import sbOld4 from "@/assets/Saddington Baynes/Old Design/Screenshot 2025-12-12 082437.png";
-import sbNew1 from "@/assets/Saddington Baynes/New Design/Screenshot 2026-01-08 142322.png";
-import sbNew2 from "@/assets/Saddington Baynes/New Design/Screenshot 2026-01-08 144231.png";
-import sbNew3 from "@/assets/Saddington Baynes/New Design/Screenshot 2026-01-08 144259.png";
-import sbNew4 from "@/assets/Saddington Baynes/New Design/Screenshot 2026-01-08 144329.png";
-import sbNew5 from "@/assets/Saddington Baynes/New Design/Screenshot 2026-01-08 144348.png";
-import sbNew6 from "@/assets/Saddington Baynes/New Design/Screenshot 2026-01-08 144406.png";
-import sbNewFooter from "@/assets/Saddington Baynes/New Design/Footer Version 1.jpg";
-import sbSketch1 from "@/assets/Saddington Baynes/Drawing UI/CamScanner_29-03-2026_16.31_1.jpg";
-import sbSketch2 from "@/assets/Saddington Baynes/Drawing UI/CamScanner_29-03-2026_16.32_1.jpg";
-import sbWipArt from "@/assets/Saddington Baynes/Drawing UI/mnQFGTOybpvGItxyrNN5gtUZogc.avif";
+import projectPillatea from "@/assets/project-pillatea.png";
+import projectFancast from "@/assets/project-fancast.jpg";
+import projectSauce from "@/assets/project-sauce.jpg";
+import anubisHifi1 from "@/assets/anubis/anubis-hifi-1.jpg";
+import anubisHifi3 from "@/assets/anubis/anubis-hifi-3.jpg";
+import anubisOld1 from "@/assets/anubis/anubis-old-1.jpg";
+import anubisEthos from "@/assets/anubis/Ethos.png";
+import anubisPlans from "@/assets/anubis/Plans.png";
+import anubisSketch1 from "@/assets/anubis/Sketch1.png";
+import sbNew1 from "@/assets/saddington/sb-new-1.png";
+import sbNew2 from "@/assets/saddington/sb-new-2.png";
+import sbNew3 from "@/assets/saddington/sb-new-3.png";
+import sbNew4 from "@/assets/saddington/sb-new-4.png";
+import sbNew5 from "@/assets/saddington/sb-new-5.png";
+import sbNew6 from "@/assets/saddington/sb-new-6.png";
+import hhgLanding from "@/assets/hitchhikers/landing-page.png";
+import hhgAbout from "@/assets/hitchhikers/about-the-show.png";
+import hhgCreatives from "@/assets/hitchhikers/creatives.png";
+import hhgSubscribe from "@/assets/hitchhikers/newsletter-subscribe.png";
+import hhgVenue from "@/assets/hitchhikers/venue.png";
+import hhgFooter from "@/assets/hitchhikers/footer.png";
+import migraineDesktopFinal from "@/assets/migraine/desktop-final.png";
+import migraineDesktopWireframe from "@/assets/migraine/desktop-wireframe.png";
+import migraineMobileFinal from "@/assets/migraine/mobile-final.png";
+import migraineMobileWireframe from "@/assets/migraine/mobile-wireframe.png";
+import migraineBriefRationale from "@/assets/migraine/brief-rationale.png";
+import skcDesktopHero from "@/assets/silver-king/desktop-hero.png";
+import skcBrandLockup from "@/assets/silver-king/brand-lockup.png";
+import skcCardMockup from "@/assets/silver-king/business-card-mockup.png";
+import skcCapMockup from "@/assets/silver-king/cap-mockup.png";
+import skcTennisMockup from "@/assets/silver-king/tennis-court-mockup.png";
+import skcHoardingMockup from "@/assets/silver-king/hoarding-mockup.png";
+import arcNicole from "@/assets/archive/archive-new-2.png";
+import arcVerstappen from "@/assets/archive/archive-new-4.png";
+import arcYeezy from "@/assets/archive/img17.jpg";
+import arcOculus from "@/assets/archive/img18.jpg";
+import arcPorsche from "@/assets/archive/img19.jpg";
+import arcIoniq from "@/assets/archive/img20.jpg";
+import arcPhoto1 from "@/assets/archive/img36.jpg";
+import arcPhoto2 from "@/assets/archive/img37.jpg";
+import arcGarage from "@/assets/archive/img43.jpg";
+import arcFog from "@/assets/archive/img45.jpg";
+import arcColorLight from "@/assets/archive/img46.jpg";
+import arcSkyShoes from "@/assets/archive/img51.jpg";
+import arcStillLife from "@/assets/archive/img52.jpg";
+import arcPercy1 from "@/assets/archive/img56.jpg";
+import arcPercy2 from "@/assets/archive/img57.jpg";
+import arcPercy3 from "@/assets/archive/img61.jpg";
+import arcYarimiDark from "@/assets/archive/img77.jpg";
+import arcYarimiLight from "@/assets/archive/img78.jpg";
 
-// Placeholder imports for Anubis Fitness (Assets pending)
-import projectAnubis from "@/assets/Anubis_Fitness/Hero.jpg";
-import anubisPreloader from "@/assets/Anubis_Fitness/Preloader.png";
-import anubisEthos from "@/assets/Anubis_Fitness/Ethos.png";
-import anubisWhyChooseUs from "@/assets/Anubis_Fitness/WhyChooseUs.png";
-import anubisPlans from "@/assets/Anubis_Fitness/Plans.png";
-import anubisMembership from "@/assets/Anubis_Fitness/Membership.jpg";
-import anubisOld1 from "@/assets/Anubis_Fitness/anubis-old-1.jpg";
-import anubisOld2 from "@/assets/Anubis_Fitness/anubis-old-2.jpg";
-import anubisOld3 from "@/assets/Anubis_Fitness/anubis-old-3.jpg";
+export type ProjectType = "CLIENT" | "INTERVIEW BRIEF" | "ARCHIVE";
 
-import anubisSketch1 from "@/assets/Anubis_Fitness/Sketch1.png";
-import anubisSketch2 from "@/assets/Anubis_Fitness/Sketch2.png";
-import anubisHifi1 from "@/assets/Anubis_Fitness/anubis-hifi-1.jpg";
-import anubisHifi2 from "@/assets/Anubis_Fitness/anubis-hifi-2.jpg";
-import anubisHifi3 from "@/assets/Anubis_Fitness/anubis-hifi-3.jpg";
-import anubisHifi4 from "@/assets/Anubis_Fitness/anubis-hifi-4.jpg";
-
-
-
-export interface ProjectSection {
-  type: "image" | "text" | "grid" | "video" | "iframe";
-  content: string | string[];
-  title?: string;
-  subtitle?: string;
+export interface ProjectMediaFrame {
+  id: string;
+  caption: string;
+  aspect: "wide" | "square";
+  artboardId: string;
+  imageSrc?: string;
+  /** Optional looping muted video source (e.g. '/media/anubis-hero.mp4') */
+  videoSrc?: string;
 }
 
-export interface Project {
+export interface ProjectItem {
   id: string;
   title: string;
-  client: string;
-  year: string;
-  role: string;
+  type: ProjectType;
   industry: string;
-  category: string;
-  heroImage: string;
-  description: string;
-  link?: string;
-  sections: ProjectSection[];
+  year: string;
+  summary: string;
+  impact?: string;
+  note?: string;
+  services: string[];
+  /** Full-bleed slider/list cover image. Falls back to `coverBg` gradient when absent. */
+  cover?: string;
+  coverBg?: string;
+  frames: ProjectMediaFrame[];
 }
 
-export const projects: Project[] = [
-  {
-    id: "mixed-by-rose",
-    title: "MixedByRosé — Kick Streaming Package",
-    client: "MixedByRosé",
-    year: "2026",
-    role: "Brand & Motion Designer",
-    industry: "Music / Streaming",
-    category: "Branding, Motion Graphics",
-    heroImage: roseOffline,
-    description: "A full Kick streaming package for a London mixing engineer, built around his personal brand and designed to hold up on screen every week.",
-    link: "https://kick.com/mixedbyrose",
-    sections: [
-      {
-        type: "text",
-        title: "The context",
-        subtitle: "Professional, studio-rooted, no fluff.",
-        content: "Rosé is a mixing engineer based in London who streams his sessions live on Kick every Thursday. He came to me directly asking for a streaming package that reflected where he was at as an engineer — professional, studio-rooted, no fluff. I took full creative control on the direction."
-      },
-      {
-        type: "text",
-        title: "What I delivered",
-        subtitle: "A complete streaming asset package.",
-        content: "A complete streaming asset package: channel banner, offline screen, live overlays, and transition animations (stringers). His personal logo was integrated throughout as the anchor of the visual identity across all states."
-      },
-      {
-        type: "text",
-        title: "The creative direction",
-        subtitle: "Studio environment over typical Kick aesthetic.",
-        content: "The brief gave me room to work, so I built something that felt like it belonged in a real studio environment rather than a typical Kick aesthetic. Black and white photography of Rosé in session grounds everything in the actual craft. Red typography cuts through without decorating — functional and direct. The result is a package that looks the same whether the stream is live, offline, or transitioning between scenes."
-      },
-      { type: "image", content: roseOffline, title: "Stream Offline Screen" },
-      { type: "image", content: roseBanner, title: "Channel Banner" },
-      {
-        type: "image",
-        content: roseStreamPaused,
-        title: "Stream Paused Screen"
-      },
-      {
-        type: "image",
-        content: roseStringer,
-        title: "Stringer Transition"
-      }
-    ]
-  },
-  {
-    id: "fancast",
-    title: "FanCast Design System",
-    client: "Self-Made",
-    year: "2024",
-    role: "Lead UX/UI Designer",
-    industry: "GAMING | Master's Degree Project",
-    category: "Branding, UI/UX",
-    heroImage: projectFancast,
-    description: "Esports has a live experience problem. Millions of fans watch online, but the platforms they use — Twitch, YouTube Gaming — don't give them much to do beyond typing in chat. FanCast is a concept platform designed to close that gap: bringing the energy of a live venue into an online stream through interaction tools built around real fan behaviour.",
-    sections: [
-      {
-        type: "text",
-        title: "The problem",
-        subtitle: "Connecting the audience.",
-        content: "Most esports viewers are watching alone, on a screen, with no way to feel connected to the match or other fans in any meaningful way. Chat moves too fast. The key moments pass without context. And for someone who's never attended a live event, there's no equivalent of the crowd — the collective reaction that makes sport feel like sport. The brief was to design something that fixed this without requiring fans to actually be in a room together."
-      },
-      {
-        type: "image",
-        content: projectFancast,
-        title: "The Vision - Mobile Interface"
-      },
-      {
-        type: "text",
-        title: "Research",
-        subtitle: "Shifting markets and viewer behaviour.",
-        content: "To understand the viewing landscape, I looked at where the audience actually was. YouTube Live hit 15.2 billion hours watched in Q2 2024, up 20.5% on the previous quarter. Twitch, by contrast, dropped 11.85% to 4.8 billion hours. Kick grew 28% and crossed 1 million peak concurrent viewers. The market is shifting and no single platform has locked in the esports audience yet. I ran a survey targeting the core user — young, low income, watching online regularly, rarely attending live events. 78% of respondents had watched five or more esports events online. They weren't casual viewers. They just had no good way to participate."
-      },
-      {
-        type: "image",
-        content: fancastResearch
-      },
-      {
-        type: "text",
-        title: "Persona",
-        subtitle: "Defining the core audience.",
-        content: "The user persona that came out of the research: Francis, 21, a student in London. Watches streams during breaks between classes. Follows esports news on social media. Has never been to a live event — not because he doesn't want to, but because the time and cost don't work. His quote: \"I really enjoy watching esports streams during my breaks, but it's tough to attend live events because I don't have the time or money for them.\""
-      },
-      {
-        type: "image",
-        content: fancastPersona
-      },
-      {
-        type: "text",
-        title: "Key friction points",
-        subtitle: "The emotional high wasn't translating online.",
-        content: "Talking to users surfaced a consistent set of problems: gameplay that's hard to follow for anyone not already deep in the scene, key moments that pass too fast to process, chat that feels repetitive and low-effort, and almost no personalisation around the teams or players they actually cared about. The emotional high of a live match — the tension before a clutch moment, the release when it lands — wasn't translating online."
-      },
-      {
-        type: "image",
-        content: fancastProblem,
-        title: "Problem Statement"
-      },
-      {
-        type: "text",
-        title: "The solution",
-        subtitle: "Three core features, designed around specific frictions.",
-        content: "Key Moment Replays: Fans miss things. A replay system tied to match-critical moments lets viewers catch up immediately without scrubbing through a full VOD. Role-Based Emotes and Dynamic Reactions: Generic emojis don't carry the weight of a crowd reaction. Emotes tied to specific roles and team affiliations give fans a way to express reactions that mean something in context. Polls and Real-Time Decisions: Giving viewers a stake in the moment. Polls around match predictions, tactical choices, and player performance keep fans active during the broadcast rather than passive."
-      },
-      {
-        type: "image",
-        content: fancastSketches,
-        title: "Ideation Sketches"
-      },
-      {
-        type: "text",
-        title: "Process",
-        subtitle: "From discover to design.",
-        content: "The design process ran through four stages: Discover (research and competitive analysis), Define (user needs and personas), Ideate (task mapping and feature prioritisation using an Eisenhower matrix), and Design (wireframes, task flows, and final screens). Competitor analysis covered Twitch (real-time community interaction) and YouTube Gaming (discoverability). Key screens designed: registration and onboarding, home feed with team following, live stream view with integrated chat and replay rail, and the account setup flow."
-      },
-      {
-        type: "image",
-        content: fancastTaskflows,
-        title: "Taskflows"
-      },
-      {
-        type: "image",
-        content: fancastHome,
-        title: "Home Interface Iteration"
-      },
-      {
-        type: "image",
-        content: fancastMainStream,
-        title: "Main Stream Experience"
-      },
-      {
-        type: "image",
-        content: fancastSignUp,
-        title: "Onboarding Experience"
-      }
-    ]
-  },
-  {
-    id: "urban-youth",
-    title: "Urban Youth",
-    client: "URBAN YOUTH ORG",
-    year: "2026",
-    role: "Brand Identity Designer",
-    industry: "Non-Profit / Education",
-    category: "Branding, Visual Identity",
-    heroImage: projectUrban,
-    description: "Urban Youth reached out in September 2024 looking for a designer to help shape their identity. They had a mission — supporting young people from all backgrounds in London — but no logo, no visual language, and no guidelines. I volunteered for the role and took the project from blank page to a full brand system.",
-    sections: [
-      {
-        type: "text",
-        title: "The brief",
-        subtitle: "Designing for an emerging organisation.",
-        content: "There wasn't a formal brief. The organisation knew what they stood for but hadn't translated that into anything visual. The invitation was open: design something positive and uplifting that could attract young people and signal Urban Youth as a credible, emerging organisation."
-      },
-      { type: "image", content: urbanIntro },
-      { type: "image", content: urbanLogo },
-      { type: "image", content: urbanIcon },
-      {
-        type: "text",
-        title: "The thinking",
-        subtitle: "A brand with attitude.",
-        content: "Young people, especially in London, don't respond to brands that feel sanitised or corporate. There's an energy to that age — something instinctively resistant to being talked down to — and I thought the brand should lean into that rather than smooth it over. The graffiti-influenced wordmark, the heavy display typography, and the bold colour palette (teal, orange, red) were all deliberate choices rooted in that idea: a brand with attitude, but one that still felt optimistic and accessible. Rebellious energy in service of a positive goal."
-      },
-      { type: "image", content: urbanPalette },
-      { type: "image", content: urbanPairing },
-      { type: "image", content: urbanDonts },
-      { type: "image", content: urbanTypo },
-      { type: "image", content: urbanTypoKelsi },
-      {
-        type: "text",
-        title: "What I delivered",
-        subtitle: "A full brand system.",
-        content: "A full brand system built for an organisation starting from zero: primary and icon logo variants, a colour palette with usage guidance, a typography system, and social media templates ready to use across platforms. The guidelines were written to be usable by non-designers — people running the organisation who would need to apply the brand themselves without a designer in the room."
-      },
-      { type: "image", content: urbanPosters, title: "Outdoor Promotion Showcase" }
-    ]
-  },
-  {
-    id: "the-sauce",
-    title: "The Sauce",
-    client: "Self-Made",
-    year: "2024",
-    role: "CREATIVE DIRECTOR & VIDEO PRODUCER",
-    industry: "DIGITAL MEDIA / VIDEO PRODUCTION | Master's Degree Project",
-    category: "Branding, Cinematography",
-    heroImage: ts01,
-    description: "A humorous and light-hearted promotional advert exploring the quirky narrative of personal transformation through high-energy storytelling and absurdity.",
-    sections: [
-      {
-        type: "text",
-        title: "The Vision",
-        subtitle: "Transformation through Absurdity.",
-        content: "The core goal was to move beyond traditional promotional aesthetics by creating a high-energy story that resonates through humor. Inspired by the quirkiness of brands like Old Spice, the vision centered on portraying an exaggerated emotional and physical shift through dynamic pacing and stylized visual techniques."
-      },
-      { type: "image", content: ts01 },
-      { type: "image", content: ts02 },
-      { type: "image", content: ts03 },
-      {
-        type: "text",
-        title: "The Challenge",
-        subtitle: "Visualizing Disconnection.",
-        content: "The project addressed the challenge of translating feelings of being unmotivated and disconnected into a compelling three-act transformation arc. This required balancing narrative design with a binary visual direction—moving from wide, static shots with muted energy to dynamic, lively camera movements."
-      },
-      { type: "image", content: ts04 },
-      { type: "image", content: ts05 },
-      { type: "image", content: ts06 },
-      { type: "image", content: ts07 },
-      { type: "image", content: ts08 },
-      { type: "image", content: ts09 },
-      { type: "image", content: ts10 },
-      { type: "image", content: ts11 },
-      { type: "image", content: ts12 },
-      { type: "image", content: ts13 },
-      { type: "image", content: ts14 },
-      { type: "image", content: ts15 },
-      { type: "image", content: ts16 },
-      { type: "image", content: ts17 },
-      { type: "image", content: ts18 },
-      { type: "image", content: ts19 },
-      { type: "image", content: ts20 },
-      { type: "image", content: ts21 },
-      { type: "image", content: ts22 },
-      {
-        type: "video",
-        content: "https://youtu.be/RmuazlDAbgQ",
-        title: "Final Advert Deliverable"
-      }
-    ]
-  },
-  {
-    id: "saddington",
-    title: "Saddington Baynes Web Redesign",
-    client: "Saddington Baynes",
-    year: "2025",
-    role: "Web Designer",
-    industry: "Healthcare / Pharma / Creative Production",
-    category: "Web Design, UI/UX",
-    heroImage: projectSaddington,
-    description: "Saddington Baynes is a London-based creative production studio working across CGI, art, and AI. When they brought me in on contract in October 2025, their website needed a ground-up redesign — cleaner navigation, better visual hierarchy, and a structure that could actually do justice to the volume and quality of work they produce.",
-    sections: [
-      {
-        type: "text",
-        title: "The brief",
-        subtitle: "Polished and accessible.",
-        content: "Six pages: Homepage, Works, Services, About, Blog, and Contact. The direction was clear — keep the existing branding, don't reinvent it, but build something that felt more polished, easier to navigate, and gave more real estate to visuals. No excessive pop-ups, three responsive breakpoints, and a site that could load without performance issues despite some heavy assets."
-      },
-      {
-        type: "text",
-        title: "The challenge",
-        subtitle: "Organizing content volume.",
-        content: "The hardest part was the content volume. Saddington Baynes has a substantial body of work — projects, case studies, 3D assets — and the previous site wasn't handling it well. The design problem wasn't a lack of material, it was organising and presenting it in a way that didn't overwhelm visitors. Getting the Works section and project pages to feel curated rather than crowded took the most iteration."
-      },
-      { type: "image", content: sbOld1 },
-      { type: "image", content: sbOld2 },
-      { type: "image", content: sbOld3 },
-      { type: "image", content: sbOld4 },
-      {
-        type: "text",
-        title: "The approach",
-        subtitle: "Collaborative iteration.",
-        content: "I worked within the existing Saddington Baynes brand guidelines as the foundation, then brought in additional design decisions through research and testing — proposing treatments and iterating with the team via Slack and weekly check-ins with stakeholders. The process was collaborative throughout: daily reviews, fast feedback loops, and designing to real-world constraints around assets that were still being produced by other teams while I was building. The site was built in Framer, designed to flow naturally across desktop breakpoints without requiring separate mobile-specific redesigns."
-      },
-      { type: "image", content: sbSketch1, title: "UI Architecture Ideation" },
-      { type: "image", content: sbSketch2, title: "Sitemap & Layout Strategy" },
-      { type: "image", content: sbWipArt, title: "Digital Concept Rendering" },
-      { type: "image", content: sbNew1, title: "Result: The New Frontier" },
-      { type: "image", content: sbNew2 },
-      { type: "image", content: sbNew3 },
-      { type: "image", content: sbNew4 },
-      { type: "image", content: sbNew5 },
-      { type: "image", content: sbNew6 },
-      { type: "image", content: sbNewFooter, title: "High-end Brand Implementation" },
-      {
-        type: "text",
-        title: "The outcome",
-        subtitle: "A successful launch.",
-        content: "All six pages launched and are currently live on the Saddington Baynes website. The client signed off positively — their feedback was that the redesign was a significant improvement on what they had before, and that they were happy with where the site landed."
-      },
-      {
-        type: "iframe",
-        content: "https://saddingtonbaynes.com/"
-      }
-    ]
-  },
+export const INTERVIEW_BRIEF_DISCLAIMER =
+  "Unpaid design exercise completed during an interview process — not commissioned or commercially shipped. Company name redacted ([Redacted]) for confidentiality.";
+
+export const TICKER_TEXT =
+  "Anubis Fitness memberships up 30% post-relaunch • 6 Framer pages shipped for Saddington Baynes • MSc Digital Design & Branding (Merit) • Open to UI/UX Designer & Engineer roles in London • ";
+
+export const PROJECTS: ProjectItem[] = [
   {
     id: "anubis-fitness",
     title: "Anubis Fitness",
-    client: "Anubis Fitness",
+    type: "CLIENT",
+    industry: "Fitness & Web",
     year: "2026",
-    role: "Website Redesign & Backend Remediation",
-    industry: "Health & Wellness",
-    category: "Web Design, Brand Identity",
-    heroImage: projectAnubis,
-    description: "Anubis Fitness is a London-based gym. When the owner came to me through a mutual connection, they had a website problem: the previous designer had left them with a broken membership system, payment processing wasn't working properly, and the visual direction — heavy on Egyptian mystique and dramatic imagery — wasn't matching what the gym actually was. I took on the full redesign, handling design, WordPress implementation, and the back-end work around Stripe integration and membership functionality.",
-    sections: [
+    summary:
+      "End-to-end brand relaunch, responsive web rebuild, and membership conversion architecture for an independent Stanmore gym. Replaced a bare-bones template with a bespoke industrial visual language, custom React components inside WordPress, and a frictionless Stripe signup pipeline.",
+    impact:
+      "140 active members (up from 100 in two months), −20% bounce rate in month one (Google Analytics).",
+    services: ["Web Design", "Front-End Code", "WordPress", "React", "Stripe"],
+    cover: anubisHifi1,
+    frames: [
       {
-        type: "text",
-        title: "The brief",
-        subtitle: "Community, energy, accessibility.",
-        content: "Strip back the Egyptian theming. Focus on community, energy, and accessibility. Make the membership system actually work. Keep the existing brand colours but push them harder — high contrast, vibrant, punchy. The site needed to feel alive, not mysterious."
+        id: "anubis-1",
+        caption: "Relaunch homepage — Strength in the Squad",
+        aspect: "wide",
+        artboardId: "anubis-hero",
+        imageSrc: anubisHifi1,
       },
       {
-        type: "text",
-        title: "The challenge",
-        subtitle: "Fixing a broken system.",
-        content: "The biggest hurdle wasn't the design — it was the back-end work. Stripe integration and the membership system that the previous developer had left broken required learning WordPress development and payment processing on the fly. I'm not a back-end developer by training, so that was a steep learning curve. But getting those systems working was essential; a broken payment flow kills a gym's ability to actually sign up members."
-      },
-      { type: "image", content: anubisOld1, title: "Legacy: Hero & Atmosphere" },
-      { type: "image", content: anubisOld2, title: "Legacy: Functional Membership Page" },
-      { type: "image", content: anubisOld3, title: "Legacy: Coaches & Team Integration" },
-      {
-        type: "text",
-        title: "The design direction",
-        subtitle: "Grounded in the gym experience.",
-        content: "The previous site leaned into the Anubis name with fire imagery and dark, atmospheric design. I moved away from that completely and built something grounded in the actual gym experience: community, energy, real people. Visually, I introduced an industrial design language using angular shapes with cut-off corners (trapezoids, offset rectangles) paired with the existing brand colours in high-contrast versions. The effect is energetic and contemporary rather than themed or decorative. Community photography replaced the dramatic imagery."
+        id: "anubis-2",
+        caption: "Before — the original template site",
+        aspect: "wide",
+        artboardId: "anubis-mark",
+        imageSrc: anubisOld1,
       },
       {
-        type: "grid",
-        content: [anubisSketch1, anubisSketch2],
-        title: "Sketches & Ideation: The Blueprint"
-      },
-      { type: "image", content: anubisHifi4, title: "Hi-Fi: Hero Landing | Strength In The Squad" },
-      { type: "image", content: anubisHifi3, title: "Hi-Fi: The Squad & The Arsenal | Immersive Facility Grid" },
-      { type: "image", content: anubisHifi2, title: "Hi-Fi: Visualizing Community Metrics | Why Choose Us" },
-      { type: "image", content: anubisHifi1, title: "Hi-Fi: Strategic Membership Tiers | Access For Everyone" },
-      {
-        type: "image",
-        content: anubisPreloader,
-        title: "Phase 1: Brand Preloader"
+        id: "anubis-3",
+        caption: "Ethos grid — Arsenal, Squad, Momentum, Grind",
+        aspect: "wide",
+        artboardId: "anubis-metrics",
+        imageSrc: anubisEthos,
       },
       {
-        type: "image",
-        content: projectAnubis,
-        title: "Home: Immersive Hero Experience"
+        id: "anubis-4",
+        caption: "Why choose us — 140 active members",
+        aspect: "wide",
+        artboardId: "anubis-stripe",
+        imageSrc: anubisHifi3,
       },
       {
-        type: "image",
-        content: anubisEthos,
-        title: "Home: The Anubis Ethos Section"
+        id: "anubis-5",
+        caption: "Plans & Stripe-powered membership flow",
+        aspect: "wide",
+        artboardId: "anubis-mobile",
+        imageSrc: anubisPlans,
       },
       {
-        type: "image",
-        content: anubisWhyChooseUs,
-        title: "Home: Value Propositions & Community"
+        id: "anubis-6",
+        caption: "Early sketches & wireframes",
+        aspect: "wide",
+        artboardId: "anubis-campaign",
+        imageSrc: anubisSketch1,
+      },
+    ],
+  },
+  {
+    id: "saddington-baynes",
+    title: "Saddington Baynes",
+    type: "CLIENT",
+    industry: "Creative Studio",
+    year: "2025–2026",
+    summary:
+      "Contract web design and Framer engineering for a London CGI and creative production studio (Alongside Global). Collaborated directly with the CEO and senior directors to ship six production pages, a reusable six-module component system, and a new horizontal case-study gallery standard.",
+    impact:
+      "6 responsive pages and a 6-module reusable component library shipped in Framer.",
+    services: ["Web Design", "Framer", "Figma", "Design Systems"],
+    cover: sbNew2,
+    frames: [
+      {
+        id: "sb-1",
+        caption: "Homepage — Creative Production for Healthcare + Pharma",
+        aspect: "wide",
+        artboardId: "sb-hero",
+        imageSrc: sbNew2,
       },
       {
-        type: "image",
-        content: anubisPlans,
-        title: "Home: Strategic Membership Tiers"
+        id: "sb-2",
+        caption: "Services overview & modular sections",
+        aspect: "wide",
+        artboardId: "sb-modules",
+        imageSrc: sbNew1,
       },
       {
-        type: "image",
-        content: anubisMembership,
-        title: "Membership: Full Dynamic Layout"
+        id: "sb-3",
+        caption: "Projects index & navigation flow",
+        aspect: "wide",
+        artboardId: "sb-nav",
+        imageSrc: sbNew3,
       },
       {
-        type: "text",
-        title: "The outcome",
-        subtitle: "A fully functional community hub.",
-        content: "The site is live and the project is ongoing. The membership system is functional and processing payments correctly. Current focus continues to be refining the build and iterating on the design as the gym grows."
+        id: "sb-4",
+        caption: "CGI & 3D case study layout",
+        aspect: "wide",
+        artboardId: "sb-cgi",
+        imageSrc: sbNew4,
       },
       {
-        type: "iframe",
-        content: "https://www.anubisfitness.co.uk/"
-      }
-    ]
-  }
+        id: "sb-5",
+        caption: "Responsive grid & content blocks",
+        aspect: "wide",
+        artboardId: "sb-grid",
+        imageSrc: sbNew5,
+      },
+      {
+        id: "sb-6",
+        caption: "Horizontal project gallery — new studio standard",
+        aspect: "wide",
+        artboardId: "sb-gallery",
+        imageSrc: sbNew6,
+      },
+    ],
+  },
+  {
+    id: "silver-king-club",
+    title: "The Silver King Club",
+    type: "INTERVIEW BRIEF",
+    industry: "Luxury Hospitality",
+    year: "2025",
+    summary:
+      "Standalone Bahamian beach club & marina sub-brand — primary tarpon identity system, 1440px landing page, 8' × 4' site hoarding, embossed business cards, and embroidered cap completed in 5 days.",
+    note: "Design test brief for [Redacted] (unpaid concept).",
+    services: ["Brand Identity", "Web Design", "Print Collateral", "Figma & Adobe"],
+    cover: skcDesktopHero,
+    coverBg: "linear-gradient(145deg, #163020 0%, #0e2015 60%, #09140d 100%)",
+    frames: [
+      { id: "skc-1", caption: "Flagship Landing Page Hero — Explore Silver King", aspect: "wide", artboardId: "skc-hero", imageSrc: skcDesktopHero },
+      { id: "skc-2", caption: "Primary Wordmark & Circular Tarpon Crest Lockup", aspect: "square", artboardId: "skc-crest", imageSrc: skcBrandLockup },
+      { id: "skc-3", caption: "Embossed Business Cards — Membership Director", aspect: "square", artboardId: "skc-cards", imageSrc: skcCardMockup },
+      { id: "skc-4", caption: "Embroidered Clubhouse Cap Swag", aspect: "square", artboardId: "skc-cap", imageSrc: skcCapMockup },
+      { id: "skc-5", caption: "Courtside Leisure — Branded Tarpon Crest Tennis Court", aspect: "square", artboardId: "skc-type", imageSrc: skcTennisMockup },
+      { id: "skc-6", caption: "8' × 4' Site Perimeter Construction Hoarding", aspect: "wide", artboardId: "skc-hoarding", imageSrc: skcHoardingMockup },
+    ],
+  },
+  {
+    id: "this-is-migraine",
+    title: "THIS IS MIGRAINE.",
+    type: "INTERVIEW BRIEF",
+    industry: "Healthcare / Awareness",
+    year: "2025",
+    summary:
+      "Responsive UK public-awareness landing page (Desktop 1440px & Mobile 390px) for the fictional Northline Health Foundation — designed in 2–3 hours in Figma with WCAG AA contrast and calm visual pacing.",
+    note: "Timed interview exercise for [Redacted] (unpaid concept).",
+    services: ["UI/UX Design", "Responsive Web", "Figma", "Art Direction"],
+    cover: migraineDesktopFinal,
+    coverBg: "linear-gradient(145deg, #1b365d 0%, #0e1e36 60%, #091221 100%)",
+    frames: [
+      { id: "tim-1", caption: "Final Desktop (1440px) — THIS IS MIGRAINE.", aspect: "wide", artboardId: "tim-hero", imageSrc: migraineDesktopFinal },
+      { id: "tim-2", caption: "Final Mobile (390px) — stacked cards & 2×5 grid", aspect: "wide", artboardId: "tim-tokens", imageSrc: migraineMobileFinal },
+      { id: "tim-3", caption: "5-colour brief extraction & creative rationale", aspect: "wide", artboardId: "tim-cards", imageSrc: migraineBriefRationale },
+      { id: "tim-4", caption: "Starter wireframe — Desktop (1440px)", aspect: "wide", artboardId: "tim-mode", imageSrc: migraineDesktopWireframe },
+      { id: "tim-5", caption: "Starter wireframe — Mobile (390px)", aspect: "wide", artboardId: "tim-components", imageSrc: migraineMobileWireframe },
+    ],
+  },
+  {
+    id: "hitchhikers-guide",
+    title: "The Hitchhiker's Guide",
+    type: "INTERVIEW BRIEF",
+    industry: "Theatre & Interactive Web",
+    year: "2025",
+    summary:
+      "Desktop homepage prototype for The Hitchhiker's Guide to the Galaxy West End run at Riverside Studios — built in 9 days from limited briefing-stage assets using Figma, Photoshop, and After Effects.",
+    note: "Second-stage creative challenge for [Redacted] (unpaid concept).",
+    services: ["UI/UX Design", "Figma Prototype", "Photoshop", "After Effects"],
+    cover: hhgLanding,
+    coverBg: "radial-gradient(circle at 50% 40%, #12361a 0%, #060b07 72%)",
+    frames: [
+      { id: "hhg-1", caption: "Homepage hero — navigation, Book Now CTA & retro-hardware display", aspect: "wide", artboardId: "hhg-hero", imageSrc: hhgLanding },
+      { id: "hhg-2", caption: "About The Show — weathered monitor frame & press reviews", aspect: "wide", artboardId: "hhg-cli", imageSrc: hhgAbout },
+      { id: "hhg-3", caption: "Cast & Creative — character portraits & glowing badges", aspect: "wide", artboardId: "hhg-keys", imageSrc: hhgCreatives },
+      { id: "hhg-4", caption: "Subscribe — green phosphor CRT terminal form", aspect: "wide", artboardId: "hhg-radar", imageSrc: hhgSubscribe },
+      { id: "hhg-5", caption: "Venue — Riverside Studios location & directions", aspect: "wide", artboardId: "hhg-entry42", imageSrc: hhgVenue },
+      { id: "hhg-6", caption: "Footer — handheld Guide newsletter device", aspect: "wide", artboardId: "hhg-reader", imageSrc: hhgFooter },
+    ],
+  },
+  {
+    id: "selected-brand-visuals",
+    title: "Selected Brand & Visuals",
+    type: "ARCHIVE",
+    industry: "Music, Sport & Fashion",
+    year: "2020–2025",
+    summary:
+      "Archive of brand identities, UI concepts, campaign posters, and fashion photography delivered for independent clients and personal explorations.",
+    services: ["Brand Identity", "Web UI", "Art Direction", "Photography"],
+    cover: arcYarimiDark,
+    frames: [
+      { id: "arc-7", caption: "Yarimi University — web & brand (dark)", aspect: "wide", artboardId: "arc-yarimi-dark", imageSrc: arcYarimiDark },
+      { id: "arc-8", caption: "Yarimi University — web & brand (light)", aspect: "wide", artboardId: "arc-yarimi-light", imageSrc: arcYarimiLight },
+      { id: "arc-1", caption: "NICOLE Est. London — brand identity", aspect: "wide", artboardId: "arc-nicole", imageSrc: arcNicole },
+      { id: "arc-2", caption: "Max Verstappen F1 — motorsport poster", aspect: "square", artboardId: "arc-verstappen", imageSrc: arcVerstappen },
+      { id: "arc-3", caption: "Adidas Yeezy 500 — e-commerce UI", aspect: "wide", artboardId: "arc-yeezy", imageSrc: arcYeezy },
+      { id: "arc-4", caption: "Oculus Rift — product web UI", aspect: "wide", artboardId: "arc-oculus", imageSrc: arcOculus },
+      { id: "arc-5", caption: "Porsche Taycan — automotive UI", aspect: "wide", artboardId: "arc-porsche", imageSrc: arcPorsche },
+      { id: "arc-6", caption: "Hyundai Ioniq 5 — hero UI concept", aspect: "wide", artboardId: "arc-ioniq", imageSrc: arcIoniq },
+      { id: "arc-9", caption: "Percy London — footwear sky campaign", aspect: "wide", artboardId: "arc-sky", imageSrc: arcSkyShoes },
+      { id: "arc-10", caption: "Percy London — tracksuit lookbook (01)", aspect: "square", artboardId: "arc-percy-1", imageSrc: arcPercy1 },
+      { id: "arc-11", caption: "Percy London — tracksuit lookbook (02)", aspect: "square", artboardId: "arc-percy-2", imageSrc: arcPercy2 },
+      { id: "arc-12", caption: "Percy London — hoodie campaign", aspect: "square", artboardId: "arc-percy-3", imageSrc: arcPercy3 },
+      { id: "arc-13", caption: "Urban lookbook — garage shoot", aspect: "wide", artboardId: "arc-garage", imageSrc: arcGarage },
+      { id: "arc-14", caption: "Night editorial — fog portrait", aspect: "wide", artboardId: "arc-fog", imageSrc: arcFog },
+      { id: "arc-15", caption: "Editorial portrait — colour light", aspect: "wide", artboardId: "arc-colour", imageSrc: arcColorLight },
+      { id: "arc-16", caption: "Portrait & event photography (01)", aspect: "wide", artboardId: "arc-photo-1", imageSrc: arcPhoto1 },
+      { id: "arc-17", caption: "Nightlife & crowd photography (02)", aspect: "wide", artboardId: "arc-photo-2", imageSrc: arcPhoto2 },
+      { id: "arc-18", caption: "Studio still life — detail study", aspect: "square", artboardId: "arc-still", imageSrc: arcStillLife },
+    ],
+  },
 ];
-
