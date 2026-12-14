@@ -301,7 +301,7 @@ export const WorkSlider: React.FC<WorkSliderProps> = ({
         onPointerUp={(e) => e.stopPropagation()}
         onPointerEnter={() => onHoverCard(false)}
         onPointerLeave={() => onHoverCard(true)}
-        className="fixed right-[14px] top-1/2 z-30 flex -translate-y-1/2 flex-col items-center gap-[8px] rounded-[2px] border border-[#ed1d30]/30 bg-[#0b0b0b]/85 px-[7px] py-[10px] text-[#ed1d30] backdrop-blur-sm md:right-[20px]"
+        className="fixed right-[20px] top-1/2 z-30 hidden -translate-y-1/2 flex-col items-center gap-[8px] rounded-[2px] border border-[#ed1d30]/30 bg-[#0b0b0b]/85 px-[7px] py-[10px] text-[#ed1d30] backdrop-blur-sm md:flex"
         aria-label="Drag or scroll vertically to browse projects"
       >
         <button
