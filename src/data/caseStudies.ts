@@ -53,6 +53,18 @@ import skcSlideIdentity from "@/assets/silver-king/slide-identity-system.png";
 import skcSlidePalette from "@/assets/silver-king/slide-colour-palette.png";
 import skcSlideTypeHeadline from "@/assets/silver-king/slide-type-headline.png";
 import skcSlideTypeBody from "@/assets/silver-king/slide-type-body.png";
+import sauceCover from "@/assets/the-sauce/sauce-cover.jpg";
+import sauceScript from "@/assets/the-sauce/sauce-script-story.jpg";
+import sauceStoryboard1 from "@/assets/the-sauce/sauce-storyboard-1.jpg";
+import sauceStoryboard2 from "@/assets/the-sauce/sauce-storyboard-2.jpg";
+import sauceShotList from "@/assets/the-sauce/sauce-shot-list.jpg";
+import sauceAudioList from "@/assets/the-sauce/sauce-audio-list.jpg";
+import saucePreShooting from "@/assets/the-sauce/sauce-pre-shooting.jpg";
+import sauceEquipment from "@/assets/the-sauce/sauce-equipment.jpg";
+import sauceShootDay from "@/assets/the-sauce/sauce-shoot-day.jpg";
+import sauceEditing from "@/assets/the-sauce/sauce-editing.jpg";
+import sauceMoodboard from "@/assets/the-sauce/sauce-moodboard.jpg";
+import sauceAudio from "@/assets/the-sauce/sauce-audio-ableton.jpg";
 
 export interface CaseImage {
   src: string;
@@ -692,6 +704,124 @@ export const CASE_STUDIES: Record<string, CaseStudy> = {
       ],
       honest:
         "Unpaid interview design test for [Redacted] — not commissioned or commercially shipped. Placed top of the hiring list after the in-person interview, though the role was subsequently put on hold due to an internal business decision.",
+    },
+  },
+  "the-sauce": {
+    snapshot: {
+      oneLiner:
+        "Wrote, directed, filmed, edited, and scored a humorous 1-minute promotional short film and 22-page production report for my MSc Digital Design & Branding (Digital Media Technologies) at Brunel University London.",
+      role: "Writer, Director, Cinematographer, Editor & Sound Designer",
+      timeline: "Nov 2024 — Jan 2025 (MSc Digital Media Technologies)",
+      platform: "Short Film (Sony PXW-FS7 · S-Log3) · Premiere Pro · Ableton Live 12 Lite · 22-page Report",
+      team: "Solo creative lead with Ali (camera/lighting support) & Katy (lead actor)",
+      results: [
+        { value: "Merit", label: "Contributed toward MSc Digital Design & Branding at Brunel University London" },
+        { value: "22p", label: "Interactive editorial report covering script, storyboards, shoot & evaluation" },
+        { value: "100%", label: "End-to-end workflow: script, cinematography, S-Log3 grade & original score" },
+      ],
+      hero: [
+        {
+          src: sauceCover,
+          caption: "The Sauce — Written Report cover",
+        },
+      ],
+    },
+    context: {
+      why: "As part of the Digital Media Technologies module (DX5604) on my MSc in Digital Design & Branding at Brunel University London, I was tasked with conceiving and producing a 40–60 second promotional advert supported by a comprehensive interactive PDF report and portfolio showcase.",
+      problem:
+        "Rather than making a conventional product ad, I wanted to test every stage of a real digital media pipeline — scriptwriting, storyboarding, shot planning, manual cinema camera operation, S-Log3 colour grading, and original audio composition — inside a tight academic schedule with a two-person crew and a domestic location.",
+      constraints: [
+        "Strict 40–60 second runtime requiring a complete comedic setup, payoff, and disclaimer",
+        "Small indie crew (two friends assisting on camera/lighting and performance) in a home setting",
+        "Required full documentation of pre-production, production, post-production, and critical evaluation",
+      ],
+    },
+    research: {
+      intro:
+        "I studied classic absurd, transformation-driven commercials like Old Spice and Doritos to understand how exaggerated pacing and visual contrast make short-form stories memorable, then built a mood board and ran hands-on camera practice shoots.",
+      insights: [
+        {
+          title: "Relatable struggle → absurd payoff",
+          body: "Opening with mundane, exaggerated low-energy moments (cereal without milk, collapsing after one push-up) creates immediate comedic contrast when 'the sauce' triggers an over-the-top transformation.",
+        },
+        {
+          title: "Practice shoots de-risk set day",
+          body: "Running test shoots with the Sony PXW-FS7, lenses, and lighting ahead of shoot day eliminated technical guesswork and kept our small crew agile on set.",
+        },
+        {
+          title: "Colour and tempo carry the narrative",
+          body: "Pairing cool, desaturated visuals early on with warm, saturated tones and a fast-paced custom score turns a simple 1-minute gag into a cohesive visual arc.",
+        },
+      ],
+      visuals: [
+        { src: sauceMoodboard, caption: "Visual mood board — tone & references" },
+        { src: sauceScript, caption: "Script concept & visual inspiration" },
+      ],
+    },
+    process: {
+      decisions: [
+        {
+          title: "Hand-drawn storyboards, shot list & audio sheet",
+          chose: "Map every frame on paper storyboards alongside a structured shot list and 22-cue audio list before rolling camera.",
+          because: "Locking framing, camera angles, and voiceover/Foley cues early meant shoot day stayed focused and every cut had a clear purpose in the edit.",
+        },
+        {
+          title: "Cinema camera (Sony PXW-FS7) in S-Log3",
+          chose: "Shoot in S-Log3 on a Sony PXW-FS7 paired with SmallRig RC120B, Aputure MC lighting, and an external field monitor.",
+          because: "Capturing flat S-Log3 footage preserved maximum dynamic range so the dramatic shift from dull morning gloom to vibrant energy could be sculpted cleanly in Lumetri Color.",
+        },
+        {
+          title: "Controlled home location",
+          chose: "Film across familiar living room and kitchen spaces rather than renting an external studio.",
+          because: "Matched the everyday domestic premise of Sarah's morning routine while giving complete control over lighting rigs and timing.",
+        },
+        {
+          title: "Custom soundtrack in Ableton Live 12 Lite",
+          chose: "Layer, arrange, compress, EQ, and mix an original fast-paced track and drum-loop progression in Ableton Live instead of using a generic stock track.",
+          because: "Tailoring the tempo and dynamics directly to the jump cuts elevated the comedic timing without overpowering the voiceover.",
+        },
+      ],
+      visuals: [
+        { src: sauceStoryboard1, caption: "Hand-drawn storyboard (1/2)" },
+        { src: sauceStoryboard2, caption: "Hand-drawn storyboard (2/2)" },
+        { src: sauceShotList, caption: "Production shot list" },
+        { src: sauceAudioList, caption: "22-cue audio & sound list" },
+        { src: sauceEquipment, caption: "Sony PXW-FS7 & lighting kit" },
+        { src: saucePreShooting, caption: "Pre-shooting framing & test setup" },
+      ],
+    },
+    solution: {
+      choices: [
+        {
+          choice: "Cool-to-warm S-Log3 colour arc in Premiere Pro",
+          solves: "Visually communicates Sarah's transformation from muted, low-energy morning hues to vibrant, high-energy warmth the moment she tries The Sauce.",
+        },
+        {
+          choice: "Original Ableton Live 12 Lite score & voiceover mix",
+          solves: "Drives the comedic montage with crisp compression, reverb, and dynamic drum-loop variation synced to the edit.",
+        },
+        {
+          choice: "22-page bold orange editorial report",
+          solves: "Documents the entire creative and technical workflow — script, storyboards, set photography, grading, audio, and critical evaluation — as a cohesive brand artefact.",
+        },
+      ],
+      visuals: [
+        { src: sauceShootDay, caption: "Shoot day — hero prop & set stills" },
+        { src: sauceEditing, caption: "Premiere Pro — S-Log3 colour grade" },
+        { src: sauceAudio, caption: "Ableton Live 12 Lite — score & mix" },
+      ],
+    },
+    impact: {
+      metrics: [
+        { value: "Merit", label: "Part of MSc Digital Design & Branding at Brunel University London" },
+        { value: "22p", label: "Full pre-to-post production report & critical evaluation delivered" },
+      ],
+      qualitative: [
+        "Demonstrated full-stack creative production: writing, directing, operating a Sony PXW-FS7, S-Log3 grading in Premiere Pro, and scoring in Ableton Live.",
+        "What I'd improve next: layer more bespoke Foley sound effects for physical actions and expand Sarah's character arc with an extra visual beat.",
+      ],
+      honest:
+        "Academic MSc project completed for Brunel University London (Digital Media Technologies, January 2025). The final 1-minute film (116 MB master) is archived offline; the report spreads above capture the full production pipeline.",
     },
   },
 };

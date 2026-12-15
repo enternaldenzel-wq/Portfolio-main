@@ -16,7 +16,7 @@ interface CaseStudyOverlayProps {
   onClose: () => void;
 }
 
-const GROUPS: ProjectType[] = ["CLIENT", "INTERVIEW BRIEF", "ARCHIVE"];
+const GROUPS: ProjectType[] = ["CLIENT", "INTERVIEW BRIEF", "MSC PROJECT", "ARCHIVE"];
 
 export const CaseStudyOverlay: React.FC<CaseStudyOverlayProps> = ({
   project,

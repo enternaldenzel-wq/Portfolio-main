@@ -50,8 +50,14 @@ import arcPercy2 from "@/assets/archive/img57.jpg";
 import arcPercy3 from "@/assets/archive/img61.jpg";
 import arcYarimiDark from "@/assets/archive/img77.jpg";
 import arcYarimiLight from "@/assets/archive/img78.jpg";
+import sauceCover from "@/assets/the-sauce/sauce-cover.jpg";
+import sauceScript from "@/assets/the-sauce/sauce-script-story.jpg";
+import sauceStoryboard1 from "@/assets/the-sauce/sauce-storyboard-1.jpg";
+import sauceEquipment from "@/assets/the-sauce/sauce-equipment.jpg";
+import sauceEditing from "@/assets/the-sauce/sauce-editing.jpg";
+import sauceAudio from "@/assets/the-sauce/sauce-audio-ableton.jpg";
 
-export type ProjectType = "CLIENT" | "INTERVIEW BRIEF" | "ARCHIVE";
+export type ProjectType = "CLIENT" | "INTERVIEW BRIEF" | "MSC PROJECT" | "ARCHIVE";
 
 export interface ProjectMediaFrame {
   id: string;
@@ -260,6 +266,26 @@ export const PROJECTS: ProjectItem[] = [
       { id: "hhg-4", caption: "Subscribe — green phosphor CRT terminal form", aspect: "wide", artboardId: "hhg-radar", imageSrc: hhgSubscribe },
       { id: "hhg-5", caption: "Venue — Riverside Studios location & directions", aspect: "wide", artboardId: "hhg-entry42", imageSrc: hhgVenue },
       { id: "hhg-6", caption: "Footer — handheld Guide newsletter device", aspect: "wide", artboardId: "hhg-reader", imageSrc: hhgFooter },
+    ],
+  },
+  {
+    id: "the-sauce",
+    title: "The Sauce",
+    type: "MSC PROJECT",
+    industry: "Film, Brand & Sound",
+    year: "2025",
+    summary:
+      "MSc Digital Design & Branding project at Brunel University London — a humorous 1-minute promotional short film, 22-page editorial report, and original Ableton soundtrack directed, shot on Sony PXW-FS7, and graded in Premiere Pro.",
+    services: ["Art Direction", "Cinematography", "Premiere Pro", "Ableton Live"],
+    cover: sauceCover,
+    coverBg: "linear-gradient(145deg, #d9480f 0%, #6b1f06 60%, #180904 100%)",
+    frames: [
+      { id: "ts-1", caption: "The Sauce — Written Report cover", aspect: "wide", artboardId: "ts-cover", imageSrc: sauceCover },
+      { id: "ts-2", caption: "Script & visual storytelling stills", aspect: "square", artboardId: "ts-script", imageSrc: sauceScript },
+      { id: "ts-3", caption: "Hand-drawn production storyboards", aspect: "square", artboardId: "ts-board", imageSrc: sauceStoryboard1 },
+      { id: "ts-4", caption: "Sony PXW-FS7 & lighting kit", aspect: "square", artboardId: "ts-kit", imageSrc: sauceEquipment },
+      { id: "ts-5", caption: "Premiere Pro S-Log3 colour grading", aspect: "square", artboardId: "ts-grade", imageSrc: sauceEditing },
+      { id: "ts-6", caption: "Ableton Live 12 Lite sound design", aspect: "wide", artboardId: "ts-audio", imageSrc: sauceAudio },
     ],
   },
   {
