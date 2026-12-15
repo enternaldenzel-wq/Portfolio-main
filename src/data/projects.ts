@@ -56,6 +56,7 @@ import sauceStoryboard1 from "@/assets/the-sauce/sauce-storyboard-1.jpg";
 import sauceEquipment from "@/assets/the-sauce/sauce-equipment.jpg";
 import sauceEditing from "@/assets/the-sauce/sauce-editing.jpg";
 import sauceAudio from "@/assets/the-sauce/sauce-audio-ableton.jpg";
+import saucePreview from "@/assets/the-sauce/sauce-preview.mp4";
 
 export type ProjectType = "CLIENT" | "INTERVIEW BRIEF" | "MSC PROJECT" | "ARCHIVE";
 
@@ -81,6 +82,8 @@ export interface ProjectItem {
   services: string[];
   /** Full-bleed slider/list cover image. Falls back to `coverBg` gradient when absent. */
   cover?: string;
+  /** Optional muted looping cover video shown on the homepage slider & gallery card. */
+  coverVideo?: string;
   coverBg?: string;
   frames: ProjectMediaFrame[];
 }
@@ -278,6 +281,7 @@ export const PROJECTS: ProjectItem[] = [
       "MSc Digital Design & Branding project at Brunel University London — a humorous 1-minute promotional short film, 22-page editorial report, and original Ableton soundtrack directed, shot on Sony PXW-FS7, and graded in Premiere Pro.",
     services: ["Art Direction", "Cinematography", "Premiere Pro", "Ableton Live"],
     cover: sauceCover,
+    coverVideo: saucePreview,
     coverBg: "linear-gradient(145deg, #d9480f 0%, #6b1f06 60%, #180904 100%)",
     frames: [
       { id: "ts-1", caption: "The Sauce — Written Report cover", aspect: "wide", artboardId: "ts-cover", imageSrc: sauceCover },

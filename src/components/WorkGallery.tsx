@@ -89,15 +89,27 @@ export const WorkGallery: React.FC<WorkGalleryProps> = ({
             {/* Primary Visual Frame */}
             <div
               className="relative aspect-[16/10] w-full overflow-hidden border border-[#ed1d30]/15 bg-[#121212] transition-transform duration-500 group-hover:scale-[1.012]"
-              style={project.cover ? undefined : { background: project.coverBg }}
+              style={project.cover || project.coverVideo ? undefined : { background: project.coverBg }}
             >
-              {project.cover && (
-                <img
-                  src={project.cover}
-                  alt={project.title}
-                  draggable={false}
+              {project.coverVideo ? (
+                <video
+                  src={project.coverVideo}
+                  poster={project.cover}
+                  autoPlay
+                  loop
+                  muted
+                  playsInline
                   className="h-full w-full object-cover"
                 />
+              ) : (
+                project.cover && (
+                  <img
+                    src={project.cover}
+                    alt={project.title}
+                    draggable={false}
+                    className="h-full w-full object-cover"
+                  />
+                )
               )}
             </div>
 

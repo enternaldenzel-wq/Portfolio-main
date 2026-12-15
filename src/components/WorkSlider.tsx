@@ -231,15 +231,27 @@ export const WorkSlider: React.FC<WorkSliderProps> = ({
           <div
             ref={(el) => (imgRefs.current[i] = el)}
             className="absolute inset-0 will-change-transform"
-            style={p.cover ? undefined : { background: p.coverBg }}
+            style={p.cover || p.coverVideo ? undefined : { background: p.coverBg }}
           >
-            {p.cover && (
-              <img
-                src={p.cover}
-                alt={p.title}
-                draggable={false}
+            {p.coverVideo ? (
+              <video
+                src={p.coverVideo}
+                poster={p.cover}
+                autoPlay
+                loop
+                muted
+                playsInline
                 className="h-full w-full object-cover"
               />
+            ) : (
+              p.cover && (
+                <img
+                  src={p.cover}
+                  alt={p.title}
+                  draggable={false}
+                  className="h-full w-full object-cover"
+                />
+              )
             )}
           </div>
           <div className="absolute inset-0 bg-black/55" />
