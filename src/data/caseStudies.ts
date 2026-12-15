@@ -8,6 +8,7 @@ import anubisEthos from "@/assets/anubis/Ethos.png";
 import anubisMembership from "@/assets/anubis/Membership.jpg";
 import anubisSketch1 from "@/assets/anubis/Sketch1.png";
 import anubisSketch2 from "@/assets/anubis/Sketch2.png";
+import anubisWalkthrough from "@/assets/anubis/anubis-walkthrough.mp4";
 import sbNew1 from "@/assets/saddington/sb-new-1.png";
 import sbNew2 from "@/assets/saddington/sb-new-2.png";
 import sbNew3 from "@/assets/saddington/sb-new-3.png";
@@ -19,6 +20,7 @@ import sbOld2 from "@/assets/saddington/sb-old-2.png";
 import sbOld3 from "@/assets/saddington/sb-old-3.png";
 import sbSketch1 from "@/assets/saddington/sb-sketch-1.jpg";
 import sbSketch2 from "@/assets/saddington/sb-sketch-2.jpg";
+import sbHorizontalGallery from "@/assets/saddington/sb-horizontal-gallery.mp4";
 import hhgLanding from "@/assets/hitchhikers/landing-page.png";
 import hhgAbout from "@/assets/hitchhikers/about-the-show.png";
 import hhgCreatives from "@/assets/hitchhikers/creatives.png";
@@ -70,6 +72,7 @@ export interface CaseImage {
   src: string;
   caption: string;
   kind?: "image" | "video" | "youtube";
+  badge?: string;
 }
 
 export interface CaseMetric {
@@ -133,9 +136,9 @@ export const CASE_STUDIES: Record<string, CaseStudy> = {
       platform: "Responsive website · WordPress with custom HTML, CSS & React · Stripe",
       team: "Solo designer & front-end developer, reporting directly to the gym owner",
       results: [
-        { value: "140", label: "Active members (up from 100 within two months of relaunch)" },
-        { value: "−20%", label: "Bounce rate in the first month (Google Analytics)" },
-        { value: "~30", label: "Social visual assets produced per month" },
+        { value: "+30%", label: "Active memberships (100 → 140 of 150 initial cap within 2 months · Stripe & gym records)" },
+        { value: "−20%", label: "Homepage bounce rate in month one post-relaunch (Google Analytics)" },
+        { value: "100%", label: "Stripe-to-WordPress member ID sync restored after mapping fix" },
       ],
       hero: [{ src: anubisHifi1, caption: "Relaunch homepage — Strength in the Squad" }],
     },
@@ -170,6 +173,10 @@ export const CASE_STUDIES: Record<string, CaseStudy> = {
           title: "Paid members weren't syncing in WordPress",
           body: "Inspecting Stripe alongside WordPress member management revealed that generated account member IDs weren't consistently carrying over, leaving paying members marked as inactive.",
         },
+        {
+          title: "Prospective members faced sign-up friction",
+          body: "Talking with staff and members confirmed people wanted to check equipment, compare tiers, and join on mobile without calling reception — which also informs our next usability test around checkout drop-off.",
+        },
       ],
     },
     process: {
@@ -203,7 +210,7 @@ export const CASE_STUDIES: Record<string, CaseStudy> = {
         },
         {
           choice: "Ethos grid and 'Why Choose Us' stats",
-          solves: "Highlights the gym's community-first character, equipment, and 140 active members in scannable blocks.",
+          solves: "Highlights the gym's community-first character, equipment, and 140 active members (nearing its 150-member founding capacity) in scannable blocks.",
         },
         {
           choice: "Plans carousel wired into the repaired Stripe → WordPress flow",
@@ -211,6 +218,12 @@ export const CASE_STUDIES: Record<string, CaseStudy> = {
         },
       ],
       visuals: [
+        {
+          src: anubisWalkthrough,
+          caption: "Live site walkthrough — hero, plans carousel & signup flow",
+          kind: "video",
+          badge: "LIVE WALKTHROUGH",
+        },
         { src: anubisEthos, caption: "Ethos grid — Arsenal, Squad, Momentum, Grind" },
         { src: anubisHifi3, caption: "Why choose us — headline stats" },
         { src: anubisHifi4, caption: "Plans — membership options" },
@@ -221,15 +234,15 @@ export const CASE_STUDIES: Record<string, CaseStudy> = {
     },
     impact: {
       metrics: [
-        { value: "140", label: "Active members (grown from 100 within two months)" },
-        { value: "−20%", label: "Bounce rate in the first month (Google Analytics)" },
-        { value: "~30", label: "Social assets per month across Instagram, TikTok, Facebook and LinkedIn" },
+        { value: "+30%", label: "Active memberships (100 → 140 of 150 cap in 2 months · Stripe & gym records)" },
+        { value: "−20%", label: "Bounce rate in month one post-relaunch (Google Analytics)" },
+        { value: "~30", label: "Social assets/month across Instagram, TikTok, Facebook & LinkedIn" },
       ],
       honest:
-        "I wasn't able to build out the remaining inner pages because the owner was still undecided on the direction for them.",
+        "Remaining inner pages (coaches, classes, about) were paused while the gym owner finalised content direction.",
       next: [
+        "Run moderated mobile usability tests with prospective members on the plan comparison and Stripe checkout flow.",
         "Build out the remaining inner pages (coaches, classes, and about) once the owner locks in content direction.",
-        "Track funnel conversion across individual membership plans in Google Analytics to optimise tier framing.",
       ],
     },
   },
@@ -238,14 +251,14 @@ export const CASE_STUDIES: Record<string, CaseStudy> = {
     snapshot: {
       oneLiner:
         "Designed and built six Framer pages for a London healthcare and pharma creative production studio during its brand relaunch.",
-      role: "Web & Digital Designer (Contract) — design and Framer build",
+      role: "Web & Digital Designer (Contract) — layout, navigation, component system & Framer build (3D/CGI assets supplied by studio)",
       timeline: "October 2025 — January 2026",
       platform: "Responsive website · Framer (desktop, tablet, mobile) · Figma",
-      team: "Worked directly with the owner, project manager, and senior team",
+      team: "Worked directly with the owner, project manager, and senior CGI/production team",
       results: [
-        { value: "6", label: "Production pages designed and built in Framer" },
-        { value: "6", label: "Reusable template modules in a component library" },
-        { value: "1", label: "New horizontal gallery, adopted as the studio's standard for 3D and CGI work" },
+        { value: "Live", label: "Launched on saddingtonbaynes.com across 6 responsive Framer pages" },
+        { value: "Standard", label: "Horizontal project gallery adopted as the studio's new 3D/CGI showcase format" },
+        { value: "6", label: "Reusable Framer template modules enabling the 6–7 person team to publish independently" },
       ],
       hero: [{ src: sbNew2, caption: "New homepage — Creative Production for Healthcare + Pharma" }],
     },
@@ -291,8 +304,8 @@ export const CASE_STUDIES: Record<string, CaseStudy> = {
         },
         {
           title: "Wireframe and prototype in Figma first",
-          chose: "Simplified user journeys through wireframes and prototypes before building.",
-          because: "It sped up design approvals and kept the build efficient for a small team.",
+          chose: "Mapped simplified user journeys in Figma before building in Framer.",
+          because: "Aligned the small team on navigation and layout hierarchy early, keeping the Framer build focused.",
         },
         {
           title: "A horizontally scrolling project gallery",
@@ -308,7 +321,7 @@ export const CASE_STUDIES: Record<string, CaseStudy> = {
       ],
       visuals: [
         { src: sbSketch1, caption: "Sketch — horizontal gallery column layout" },
-        { src: sbSketch2, caption: "Sketch — page layout exploration" },
+        { src: sbSketch2, caption: "Sketch — 404 error page layout" },
       ],
     },
     solution: {
@@ -327,27 +340,31 @@ export const CASE_STUDIES: Record<string, CaseStudy> = {
         },
       ],
       visuals: [
-        { src: sbNew1, caption: "Services overview" },
-        { src: sbNew3, caption: "Horizontal project gallery" },
-        { src: sbNew4, caption: "Our Works Page" },
-        { src: sbNew5, caption: "Content blocks" },
-        { src: sbNew6, caption: "Services" },
+        {
+          src: sbHorizontalGallery,
+          caption: "Horizontal project gallery — live scroll interaction",
+          kind: "video",
+          badge: "LIVE INTERACTION",
+        },
+        { src: sbNew1, caption: "Project detail layout" },
+        { src: sbNew4, caption: "Our Works page" },
+        { src: sbNew5, caption: "Modular content blocks" },
+        { src: sbNew6, caption: "Services overview" },
       ],
       before: { src: sbOld1, caption: "Before" },
       after: { src: sbNew2, caption: "After" },
     },
     impact: {
       metrics: [
-        { value: "6", label: "Pages shipped in Framer" },
-        { value: "6", label: "Reusable modules in the component library" },
+        { value: "Live", label: "Relaunched saddingtonbaynes.com across desktop, tablet & mobile" },
+        { value: "6", label: "Reusable Framer modules enabling the small team to publish new work" },
       ],
       qualitative: [
-        "The redesigned site launched live on saddingtonbaynes.com.",
-        "The horizontal project gallery was adopted as the studio's new standard for showcasing 3D and CGI work.",
-        "Simplified navigation and Figma prototypes accelerated design approvals.",
+        "Authorship: I owned sitemap, layout, hierarchy, navigation, the 6-module Framer system, and build; the studio supplied the 3D/CGI hero visuals and client project imagery.",
+        "The horizontal project gallery was adopted as the studio's ongoing standard for showcasing 3D and CGI work.",
       ],
       honest:
-        "No AI was used in designing or building the website itself — AI was only used for selected copywriting at the request of the owner and project manager.",
+        "Copy was partly AI-assisted at the client's request. Design and Framer build were mine.",
       next: [
         "Rethink the structure of individual project pages to push for a fresher, more distinctive layout while staying on-brand for Saddington Baynes.",
       ],
@@ -357,14 +374,14 @@ export const CASE_STUDIES: Record<string, CaseStudy> = {
     snapshot: {
       oneLiner:
         "Designed an interactive desktop homepage prototype for The Hitchhiker's Guide to the Galaxy West End production at Riverside Studios — pairing weathered yellow retro-hardware and green phosphor CRT visuals with clear ticket booking and newsletter conversion paths.",
-      role: "Junior UI Designer candidate — research, paper sketching, UI design, asset composition & motion",
+      role: "UI/UX & Motion Designer — research, paper sketching, UI design, asset composition & motion",
       timeline: "9 days",
       platform: "Desktop Web prototype · Figma, Adobe Photoshop & After Effects",
-      team: "Solo design challenge presented to the hiring team at [Redacted]",
+      team: "Solo concept project",
       results: [
-        { value: "9d", label: "End-to-end turnaround from paper sketches to interactive Figma prototype & motion" },
-        { value: "2", label: "Core conversion paths designed: primary 'Book Now' CTA & newsletter sign-up" },
-        { value: "Final", label: "Reached the final stage across two interviews with [Redacted]" },
+        { value: "9d", label: "End-to-end concept: paper wireframes, Figma prototype, Photoshop & AE motion" },
+        { value: "2", label: "Core conversion paths designed: primary 'Book Now' CTA & Guide newsletter" },
+        { value: "2", label: "Custom After Effects motion loops built to animate the retro-hardware UI" },
       ],
       hero: [
         {
@@ -374,18 +391,18 @@ export const CASE_STUDIES: Record<string, CaseStudy> = {
       ],
     },
     context: {
-      why: "For a second-stage Junior UI Designer creative challenge at [Redacted], I was tasked with designing a desktop homepage for the West End run of The Hitchhiker's Guide to the Galaxy — introducing the show in a way that feels eccentric, immersive, and true to its sci-fi world.",
+      why: "This concept brief explored designing a desktop homepage for a West End stage run of The Hitchhiker's Guide to the Galaxy — introducing the show in a way that feels eccentric, immersive, and true to its sci-fi world.",
       problem:
-        "The brief deliberately mirrored an early client kickoff: only limited, non-final briefing-stage assets (a low-fidelity wireframe, draft client copy, and raw design assets) were provided, yet the homepage still needed to drive two clear actions — ticket bookings ('Book Now') and newsletter sign-ups.",
+        "The brief simulated an early kickoff: only limited, non-final assets (a low-fidelity wireframe, draft copy, and raw imagery) were supplied, yet the homepage still needed to drive two clear actions — ticket bookings ('Book Now') and newsletter sign-ups.",
       constraints: [
-        "Unpaid interview creative challenge for [Redacted] — company name withheld for confidentiality",
-        "Desktop homepage prototype in Figma plus a live walkthrough at the second-stage interview",
-        "Limited, non-final briefing-stage assets requiring creative repurposing and judgement",
+        "Concept project — not commercially commissioned or shipped",
+        "9-day sprint covering paper sketches, desktop Figma prototype, and custom motion",
+        "Limited, non-final briefing-stage assets requiring creative repurposing and art direction",
       ],
     },
     research: {
       intro:
-        "I researched the tone and world of The Hitchhiker's Guide to the Galaxy alongside classic space-opera visual language, while auditing every asset in the [Redacted] brief pack.",
+        "I researched the tone and world of The Hitchhiker's Guide to the Galaxy alongside classic space-opera visual language, while auditing every supplied asset in the brief pack.",
       insights: [
         {
           title: "Retro space-opera hardware cues",
@@ -417,7 +434,7 @@ export const CASE_STUDIES: Record<string, CaseStudy> = {
         {
           title: "Bespoke motion assets in After Effects",
           chose: "Produce animated video components in After Effects alongside the static Photoshop hardware frames.",
-          because: "Motion reinforced the living-terminal feel of the retro-hardware UI and elevated the interview presentation beyond flat screens.",
+          because: "Motion reinforced the living-terminal feel of the retro-hardware UI and elevated the prototype beyond flat static screens.",
         },
       ],
       visuals: [
@@ -457,29 +474,29 @@ export const CASE_STUDIES: Record<string, CaseStudy> = {
     },
     impact: {
       metrics: [
-        { value: "2", label: "Interview stages completed, reaching the final candidate group" },
-        { value: "9d", label: "From brief kickoff to Figma prototype, Photoshop assets & AE motion" },
+        { value: "9d", label: "Paper wireframes, Figma prototype, Photoshop assets & 2 AE loops" },
+        { value: "2", label: "Primary conversion goals balanced: 'Book Now' ticketing & Guide newsletter" },
       ],
       qualitative: [
-        "Hiring team feedback from [Redacted]: \"You came across as a very thoughtful, well rounded designer, and we were particularly impressed by how calmly and confidently you discussed your experience and ideas.\"",
-        "\"We also loved seeing your process for the creative challenge, especially how you started by sketching layouts on paper before developing them into high-fidelity designs. It was great to see that level of thought and creativity behind the final work.\"",
+        "Starting with paper layout sketches made hierarchy and component pacing faster to validate before investing in textured Photoshop hardware.",
+        "Reframing the passive date strip into an affirmative 'Book Now' CTA with a tactile PUSH state clarified the primary conversion path.",
       ],
       honest:
-        "Unpaid interview exercise for [Redacted] — not commissioned or shipped. The hiring team noted it was a genuinely difficult final decision, ultimately selecting another candidate solely because of prior digital design agency experience.",
+        "Concept project built from a creative brief — not commercially commissioned or shipped.",
     },
   },
   "this-is-migraine": {
     snapshot: {
       oneLiner:
         "Designed a responsive UK public-awareness campaign landing page (Desktop 1440px & Mobile 390px) for the fictional Northline Health Foundation — completed in 2–3 hours in Figma to reframe migraine beyond 'just a headache'.",
-      role: "UI/UX Designer candidate — brief analysis, art direction, responsive UI & presentation",
-      timeline: "2–3 hours (timed interview exercise)",
-      platform: "Responsive Web · Desktop (1440px) & Mobile (390px) · Figma & stock photography",
-      team: "Solo design exercise presented to the digital team at [Redacted]",
+      role: "UI/UX Designer — brief analysis, art direction, responsive UI & accessibility",
+      timeline: "2–3 hours (timed concept sprint)",
+      platform: "Responsive Web · Desktop (1440px) & Mobile (390px) · Figma",
+      team: "Solo concept project",
       results: [
         { value: "2–3h", label: "Timed sprint covering Desktop 1440px, Mobile 390px & written rationale" },
-        { value: "Final 2", label: "Reached the final two candidates in the [Redacted] hiring process" },
-        { value: "WCAG AA", label: "Low-glare navy & blue palette tuned for light-sensitive readers" },
+        { value: "AAA", label: "7.9:1 to 17.2:1 contrast across the low-glare navy & blue palette" },
+        { value: "2", label: "Responsive breakpoints (1440px desktop & 390px mobile) designed in Figma" },
       ],
       hero: [
         {
@@ -489,14 +506,14 @@ export const CASE_STUDIES: Record<string, CaseStudy> = {
       ],
     },
     context: {
-      why: "Migraine affects 1 in 7 people in the UK (~10 million), yet is routinely minimised as 'just a headache'. For a timed interview exercise with [Redacted], I received a fictional client RFP for Northline Health Foundation to design an educational, unbranded UK awareness campaign moving audiences from recognition to understanding and action.",
+      why: "Migraine affects 1 in 7 people in the UK (~10 million), yet is routinely minimised as 'just a headache'. Based on a fictional RFP for Northline Health Foundation, this concept explores an educational, unbranded UK awareness campaign moving audiences from recognition to understanding and action.",
       problem:
         "The starter wireframes provided content structure only, leaving visual tone, storytelling, and responsive hierarchy open. The challenge was conveying unseen symptoms — sensory overload, aura, brain fog, and recovery — without harsh glare, flashing effects, or cold clinical imagery that could alienate or trigger light-sensitive visitors.",
       constraints: [
-        "Unpaid interview exercise for [Redacted] (fictional RFP client: Northline Health Foundation) — company name withheld for confidentiality",
+        "Concept project (fictional organisation: Northline Health Foundation) — not commercially shipped",
         "Strict 2–3 hour time limit covering Desktop (1440px), Mobile (390px), and creative rationale",
         "Educational and unbranded — no treatment promotion, unverified medical claims, or flashing/strobing effects",
-        "Exact preservation of the 90% Migraine Trust research claim (n=594) and WCAG AA-minded readability",
+        "Exact preservation of the 90% Migraine Trust research claim (n=594) and WCAG AA+ readability",
       ],
       before: [
         { src: migraineDesktopWireframe, caption: "Starter wireframe — Desktop (1440px)" },
@@ -572,29 +589,28 @@ export const CASE_STUDIES: Record<string, CaseStudy> = {
     },
     impact: {
       metrics: [
-        { value: "Final 2", label: "Narrowed down to the final two candidates at [Redacted]" },
-        { value: "2–3h", label: "Delivered Desktop, Mobile & rationale within the timed window" },
+        { value: "17.2:1", label: "Peak contrast ratio on Deep Navy (#0B1A33) with white body text (WCAG AAA)" },
+        { value: "2–3h", label: "Delivered Desktop 1440px, Mobile 390px & 5-colour brief rationale" },
       ],
       qualitative: [
-        "Hiring team feedback from [Redacted]: \"It really came down to the final two candidates, and the whole team had a tough time choosing.\"",
-        "\"We really enjoyed your presentation. You came across with such lovely confidence, and we all really enjoyed hearing about your process and seeing how you approached the brief. Your design work was really strong, and it was clear how much thought you'd put into everything.\"",
+        "Demonstrated rapid brief deconstruction, accessible visual pacing for photophobia, and clean desktop-to-mobile responsive adaptation under a tight 3-hour constraint.",
       ],
       honest:
-        "Unpaid timed interview exercise for [Redacted] (fictional client: Northline Health Foundation) — not commissioned or commercially shipped. Reached the final two candidates, with the team ultimately choosing the other finalist.",
+        "Concept project created from a fictional public-health RFP (Northline Health Foundation) — not commercially commissioned or shipped.",
     },
   },
   "silver-king-club": {
     snapshot: {
       oneLiner:
         "Created a standalone Bahamian beach club & marina sub-brand from scratch — delivering a primary logo system, 1440px desktop landing page, 8' × 4' site hoarding, embossed business cards, and embroidered cap within 5 days.",
-      role: "Junior Designer candidate — brand identity, web UI, print & merch collateral",
-      timeline: "5 days (1-week design test brief)",
+      role: "Brand & Digital Designer — brand identity, web UI, print & merch collateral",
+      timeline: "5 days",
       platform: "Brand Identity, Web (1440px), Print & Merch · Figma, Illustrator & Photoshop",
-      team: "Solo design exercise presented in person to the team at [Redacted]",
+      team: "Solo concept project",
       results: [
-        { value: "Top", label: "Ranked top of the hiring list after the in-person interview at [Redacted]" },
-        { value: "5d", label: "Completed identity system & 4 applications ahead of the 1-week deadline" },
-        { value: "4", label: "Real-world touchpoints: web, 8' × 4' hoarding, 3.5\" × 2\" cards & cap" },
+        { value: "5d", label: "Delivered complete identity system & 4 production-scale applications" },
+        { value: "4", label: "Touchpoints across distinct scales: 1440px web, 8' × 4' hoarding, 3.5\" × 2\" cards & cap" },
+        { value: "1", label: "Cohesive coastal palette, serif type system & custom tarpon crest" },
       ],
       hero: [
         {
@@ -604,12 +620,12 @@ export const CASE_STUDIES: Record<string, CaseStudy> = {
       ],
     },
     context: {
-      why: "For a design test brief with [Redacted], I was tasked with creating a standalone Beach Club & Marina sub-brand for a 15.65-acre waterfront peninsula in the Bahamas — an old-money boating community renowned for tarpon fishing, barrier-island beaches, and an understated attitude toward wealth.",
+      why: "This concept brief explored creating a standalone Beach Club & Marina sub-brand for a 15.65-acre waterfront peninsula in the Bahamas — an old-money boating community renowned for tarpon fishing, barrier-island beaches, and an understated attitude toward wealth.",
       problem:
         "The sub-brand had to sit comfortably beside a five-star residential resort without borrowing its marks, while proving craft and judgment across vastly different scales — from a 1440px scrollable web experience down to a 3.5\" × 2\" business card and up to an 8' × 4' construction site hoarding.",
       constraints: [
-        "Unpaid interview design test for [Redacted] — company name withheld for confidentiality",
-        "1-week deadline (completed in 5 days) covering brand identity, process note, and four applications",
+        "Concept project — not commercially commissioned or shipped",
+        "5-day sprint covering brand identity, process rationale, and four real-world applications",
         "Production-plausible dimensions across print and digital (1440px web, 8' × 4' hoarding, US 3.5\" × 2\" card)",
         "Coastal, comfortable, and old-money premium tone — never loud or generic resort luxury",
       ],
@@ -695,15 +711,14 @@ export const CASE_STUDIES: Record<string, CaseStudy> = {
     },
     impact: {
       metrics: [
-        { value: "Top", label: "Ranked top of the hiring list after the in-person interview at [Redacted]" },
-        { value: "5d", label: "Brand identity & 4 real-world applications delivered in Figma, Illustrator & Photoshop" },
+        { value: "5d", label: "Full brand system & 4 real-world applications delivered in Figma, Illustrator & Photoshop" },
+        { value: "4", label: "Scales unified under one mark: desktop web, architectural hoarding, stationery & headwear" },
       ],
       qualitative: [
-        "Hiring team feedback from [Redacted]: \"You're still top of our list, so as soon as it reopens, we'll reach out to you to continue the conversation.\"",
-        "Following the in-person presentation, the hiring team confirmed the pause was purely a business decision unrelated to candidacy.",
+        "Demonstrated end-to-end brand systems thinking — adapting the same visual language cleanly from 3.5\" × 2\" tactile print to 8' × 4' architectural signage and 1440px digital UI.",
       ],
       honest:
-        "Unpaid interview design test for [Redacted] — not commissioned or commercially shipped. Placed top of the hiring list after the in-person interview, though the role was subsequently put on hold due to an internal business decision.",
+        "Concept brand & digital project created from a hospitality design brief — not commercially commissioned or shipped.",
     },
   },
   "the-sauce": {

@@ -9,6 +9,8 @@
 
   --green: #ed1d30;
   --black: #0b0b0b;
+  --ink: #ebeae6;
+  --muted: #a8a7a1;
   --green-12: rgba(237, 29, 48, 0.12);
   --green-20: rgba(237, 29, 48, 0.2);
 
@@ -64,8 +66,8 @@ a {
 .h3 {
   font-family: 'Inter', system-ui, sans-serif;
   font-weight: 700;
-  font-size: calc(14 * var(--px));
-  line-height: 0.85;
+  font-size: max(14px, calc(14.5 * var(--px)));
+  line-height: 1.28;
   letter-spacing: -0.01em;
   text-transform: uppercase;
   white-space: nowrap;
@@ -74,8 +76,8 @@ a {
 .mono {
   font-family: 'JetBrains Mono', ui-monospace, monospace;
   font-weight: 500;
-  font-size: calc(10 * var(--px));
-  line-height: 1;
+  font-size: max(12px, calc(11.5 * var(--px)));
+  line-height: 1.35;
   text-transform: uppercase;
   white-space: nowrap;
   font-feature-settings: 'zero' 1;
@@ -303,14 +305,34 @@ a {
   color: var(--green);
 }
 
-.work-overview {
+.work-hook {
   font-family: 'Inter', system-ui, sans-serif;
   font-weight: 700;
-  font-size: calc(24 * var(--px));
-  line-height: 1.08;
-  letter-spacing: -0.015em;
+  font-size: clamp(20px, calc(24 * var(--px)), 30px);
+  line-height: 1.22;
+  letter-spacing: -0.02em;
   text-transform: uppercase;
-  color: var(--green);
+  color: var(--ink);
+}
+
+.work-overview {
+  font-family: 'Inter', system-ui, sans-serif;
+  font-weight: 400;
+  font-size: clamp(16px, calc(17 * var(--px)), 20px);
+  line-height: 1.6;
+  letter-spacing: -0.005em;
+  text-transform: none;
+  color: var(--ink);
+}
+
+.work-body {
+  font-family: 'Inter', system-ui, sans-serif;
+  font-weight: 400;
+  font-size: clamp(15px, calc(15.5 * var(--px)), 17px);
+  line-height: 1.65;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--ink);
 }
 
 .work-rule-line {
@@ -367,7 +389,7 @@ img {
   }
 
   .slide-meta {
-    font-size: calc(11 * var(--px));
+    font-size: 12px;
   }
 
   .work-title {
@@ -376,7 +398,7 @@ img {
   }
 
   .work-overview {
-    font-size: calc(19 * var(--px));
+    font-size: 16px;
   }
 }
 

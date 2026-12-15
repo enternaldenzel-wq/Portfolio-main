@@ -13,7 +13,7 @@ import { WorkDetail } from "@/components/WorkDetail";
 import { ProfileView } from "@/components/ProfileView";
 import { ConnectView } from "@/components/ConnectView";
 
-const BASE_TITLE = "Denzel Nwankwo — Digital Designer & Engineer";
+const BASE_TITLE = "Denzel Nwankwo — UI/UX Designer & Engineer";
 
 const Index = () => {
   const navigate = useNavigate();

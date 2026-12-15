@@ -88,23 +88,24 @@ export const ConnectView: React.FC = () => {
       <div className="grid grid-cols-1 gap-[48px] md:grid-cols-12 md:gap-[24px]">
         {/* Left Direct Channels */}
         <div className="md:col-span-5">
-          <div className="border-t border-[#ed1d30]/20 pt-[14px]">
-            <div className="mono mb-[14px] text-[#ed1d30]/60">Availability</div>
+          <div className="border-t border-[#ed1d30]/25 pt-[14px]">
+            <div className="mono mb-[14px] text-[#ed1d30]">Availability</div>
             <p className="work-overview">
-              Open to UI/UX Designer &amp; Engineer roles in London, design
-              system contracts, and end-to-end product builds.
+              UI/UX Designer &amp; Engineer building in React, Framer, and
+              WordPress for small studios and independent brands. Open to roles
+              in London and select freelance projects.
             </p>
           </div>
 
-          <div className="mt-[40px] border-t border-[#ed1d30]/20">
+          <div className="mt-[40px] border-t border-white/15">
             <button
               type="button"
               onClick={handleCopy}
-              className="flex w-full items-center justify-between border-b border-[#ed1d30]/20 py-[14px] text-left transition-opacity hover:opacity-70"
+              className="flex w-full items-center justify-between border-b border-white/15 py-[14px] text-left transition-opacity hover:opacity-75"
             >
-              <span className="mono text-[#ed1d30]/60">Email</span>
+              <span className="mono text-[#a8a7a1]">Email</span>
               <span className="flex items-center gap-[10px]">
-                <span className="h3 text-[#ed1d30]">{EMAIL}</span>
+                <span className="h3 text-[#ebeae6]">{EMAIL}</span>
                 <span className="mono rounded-[2px] bg-[#ed1d30]/15 px-[6px] py-[3px] text-[#ed1d30]">
                   {copied ? "Copied" : "Copy"}
                 </span>
@@ -115,39 +116,39 @@ export const ConnectView: React.FC = () => {
               href="https://www.linkedin.com/in/dnwankwo"
               target="_blank"
               rel="noreferrer"
-              className="flex items-center justify-between border-b border-[#ed1d30]/20 py-[14px] transition-opacity hover:opacity-70"
+              className="flex items-center justify-between border-b border-white/15 py-[14px] transition-opacity hover:opacity-75"
             >
-              <span className="mono text-[#ed1d30]/60">LinkedIn</span>
-              <span className="h3 text-[#ed1d30]">in/dnwankwo ↗</span>
+              <span className="mono text-[#a8a7a1]">LinkedIn</span>
+              <span className="h3 text-[#ebeae6]">in/dnwankwo ↗</span>
             </a>
 
             <a
               href="https://github.com/dnwankwo"
               target="_blank"
               rel="noreferrer"
-              className="flex items-center justify-between border-b border-[#ed1d30]/20 py-[14px] transition-opacity hover:opacity-70"
+              className="flex items-center justify-between border-b border-white/15 py-[14px] transition-opacity hover:opacity-75"
             >
-              <span className="mono text-[#ed1d30]/60">GitHub</span>
-              <span className="h3 text-[#ed1d30]">github.com/dnwankwo ↗</span>
+              <span className="mono text-[#a8a7a1]">GitHub</span>
+              <span className="h3 text-[#ebeae6]">github.com/dnwankwo ↗</span>
             </a>
 
-            <div className="flex items-center justify-between border-b border-[#ed1d30]/20 py-[14px]">
-              <span className="mono text-[#ed1d30]/60">Base</span>
-              <span className="h3 text-[#ed1d30]">London, United Kingdom</span>
+            <div className="flex items-center justify-between border-b border-white/15 py-[14px]">
+              <span className="mono text-[#a8a7a1]">Base</span>
+              <span className="h3 text-[#ebeae6]">London, United Kingdom</span>
             </div>
           </div>
         </div>
 
         {/* Right Minimal Inquiry Form */}
         <div className="md:col-span-7 md:pl-[24px]">
-          <div className="border-t border-[#ed1d30]/20 pt-[14px]">
-            <div className="mono mb-[20px] text-[#ed1d30]/60">
+          <div className="border-t border-[#ed1d30]/25 pt-[14px]">
+            <div className="mono mb-[20px] text-[#ed1d30]">
               Start A Conversation
             </div>
 
             {submitted ? (
-              <div className="border border-[#ed1d30]/25 p-[28px]">
-                <div className="mono text-[#ed1d30]/65">Transmission Sent</div>
+              <div className="border border-white/15 p-[28px]">
+                <div className="mono text-[#a8a7a1]">Transmission Sent</div>
                 <p className="work-overview mt-[12px]">
                   Thanks {form.name || "there"} — I&apos;ll reply shortly.
                 </p>
@@ -189,7 +190,7 @@ export const ConnectView: React.FC = () => {
                     placeholder="NAME *"
                     value={form.name}
                     onChange={(e) => setForm({ ...form, name: e.target.value })}
-                    className="h-[48px] w-full border border-[#ed1d30]/25 bg-transparent px-[14px] mono text-[12px] text-[#ed1d30] placeholder:text-[#ed1d30]/45 focus:border-[#ed1d30] focus:outline-none"
+                    className="h-[48px] w-full border border-white/20 bg-transparent px-[14px] font-sans text-[14px] text-[#ebeae6] placeholder:font-mono placeholder:text-[12px] placeholder:uppercase placeholder:text-[#a8a7a1] focus:border-[#ed1d30] focus:outline-none"
                   />
                   <input
                     type="email"
@@ -199,7 +200,7 @@ export const ConnectView: React.FC = () => {
                     onChange={(e) =>
                       setForm({ ...form, email: e.target.value })
                     }
-                    className="h-[48px] w-full border border-[#ed1d30]/25 bg-transparent px-[14px] mono text-[12px] text-[#ed1d30] placeholder:text-[#ed1d30]/45 focus:border-[#ed1d30] focus:outline-none"
+                    className="h-[48px] w-full border border-white/20 bg-transparent px-[14px] font-sans text-[14px] text-[#ebeae6] placeholder:font-mono placeholder:text-[12px] placeholder:uppercase placeholder:text-[#a8a7a1] focus:border-[#ed1d30] focus:outline-none"
                   />
                 </div>
 
@@ -211,14 +212,14 @@ export const ConnectView: React.FC = () => {
                     onChange={(e) =>
                       setForm({ ...form, company: e.target.value })
                     }
-                    className="h-[48px] w-full border border-[#ed1d30]/25 bg-transparent px-[14px] mono text-[12px] text-[#ed1d30] placeholder:text-[#ed1d30]/45 focus:border-[#ed1d30] focus:outline-none"
+                    className="h-[48px] w-full border border-white/20 bg-transparent px-[14px] font-sans text-[14px] text-[#ebeae6] placeholder:font-mono placeholder:text-[12px] placeholder:uppercase placeholder:text-[#a8a7a1] focus:border-[#ed1d30] focus:outline-none"
                   />
                   <input
                     type="text"
                     placeholder="SCOPE / ROLE"
                     value={form.type}
                     onChange={(e) => setForm({ ...form, type: e.target.value })}
-                    className="h-[48px] w-full border border-[#ed1d30]/25 bg-transparent px-[14px] mono text-[12px] text-[#ed1d30] placeholder:text-[#ed1d30]/45 focus:border-[#ed1d30] focus:outline-none"
+                    className="h-[48px] w-full border border-white/20 bg-transparent px-[14px] font-sans text-[14px] text-[#ebeae6] placeholder:font-mono placeholder:text-[12px] placeholder:uppercase placeholder:text-[#a8a7a1] focus:border-[#ed1d30] focus:outline-none"
                   />
                 </div>
 
@@ -229,7 +230,7 @@ export const ConnectView: React.FC = () => {
                   onChange={(e) =>
                     setForm({ ...form, message: e.target.value })
                   }
-                  className="h-[130px] w-full resize-none border border-[#ed1d30]/25 bg-transparent p-[14px] mono text-[12px] leading-[1.5] text-[#ed1d30] placeholder:text-[#ed1d30]/45 focus:border-[#ed1d30] focus:outline-none"
+                  className="h-[130px] w-full resize-none border border-white/20 bg-transparent p-[14px] font-sans text-[14px] leading-[1.6] text-[#ebeae6] placeholder:font-mono placeholder:text-[12px] placeholder:uppercase placeholder:text-[#a8a7a1] focus:border-[#ed1d30] focus:outline-none"
                 />
 
                 {error && (

@@ -58,7 +58,7 @@ import sauceEditing from "@/assets/the-sauce/sauce-editing.jpg";
 import sauceAudio from "@/assets/the-sauce/sauce-audio-ableton.jpg";
 import saucePreview from "@/assets/the-sauce/sauce-preview.mp4";
 
-export type ProjectType = "CLIENT" | "INTERVIEW BRIEF" | "MSC PROJECT" | "ARCHIVE";
+export type ProjectType = "CLIENT" | "CONCEPT" | "MSC PROJECT" | "ARCHIVE";
 
 export interface ProjectMediaFrame {
   id: string;
@@ -212,12 +212,11 @@ export const PROJECTS: ProjectItem[] = [
   {
     id: "silver-king-club",
     title: "The Silver King Club",
-    type: "INTERVIEW BRIEF",
+    type: "CONCEPT",
     industry: "Luxury Hospitality",
     year: "2026",
     summary:
-      "Standalone Bahamian beach club & marina sub-brand — primary tarpon identity system, 1440px landing page, 8' × 4' site hoarding, embossed business cards, and embroidered cap completed in 5 days.",
-    note: "Design test brief for [Redacted] (unpaid concept).",
+      "Standalone Bahamian beach club & marina sub-brand concept — primary tarpon identity system, 1440px landing page, 8' × 4' site hoarding, embossed business cards, and embroidered cap completed in 5 days.",
     services: ["Brand Identity", "Web Design", "Print Collateral", "Figma & Adobe"],
     cover: skcDesktopHero,
     coverBg: "linear-gradient(145deg, #163020 0%, #0e2015 60%, #09140d 100%)",
@@ -233,12 +232,11 @@ export const PROJECTS: ProjectItem[] = [
   {
     id: "this-is-migraine",
     title: "THIS IS MIGRAINE.",
-    type: "INTERVIEW BRIEF",
+    type: "CONCEPT",
     industry: "Healthcare / Awareness",
     year: "2026",
     summary:
-      "Responsive UK public-awareness landing page (Desktop 1440px & Mobile 390px) for the fictional Northline Health Foundation — designed in 2–3 hours in Figma with WCAG AA contrast and calm visual pacing.",
-    note: "Timed interview exercise for [Redacted] (unpaid concept).",
+      "Responsive UK public-awareness landing page concept (Desktop 1440px & Mobile 390px) designed in a 2–3 hour Figma sprint with WCAG AAA contrast and calm visual pacing.",
     services: ["UI/UX Design", "Responsive Web", "Figma", "Art Direction"],
     cover: migraineDesktopFinal,
     coverBg: "linear-gradient(145deg, #1b365d 0%, #0e1e36 60%, #091221 100%)",
@@ -253,12 +251,11 @@ export const PROJECTS: ProjectItem[] = [
   {
     id: "hitchhikers-guide",
     title: "The Hitchhiker's Guide",
-    type: "INTERVIEW BRIEF",
+    type: "CONCEPT",
     industry: "Theatre & Interactive Web",
     year: "2026",
     summary:
-      "Desktop homepage prototype for The Hitchhiker's Guide to the Galaxy West End run at Riverside Studios — built in 9 days from limited briefing-stage assets using Figma, Photoshop, and After Effects.",
-    note: "Second-stage creative challenge for [Redacted] (unpaid concept).",
+      "Desktop homepage concept for a West End stage run of The Hitchhiker's Guide to the Galaxy — built in 9 days from limited briefing-stage assets using Figma, Photoshop, and After Effects.",
     services: ["UI/UX Design", "Figma Prototype", "Photoshop", "After Effects"],
     cover: hhgLanding,
     coverBg: "radial-gradient(circle at 50% 40%, #12361a 0%, #060b07 72%)",
@@ -294,33 +291,25 @@ export const PROJECTS: ProjectItem[] = [
   },
   {
     id: "selected-brand-visuals",
-    title: "Selected Brand & Visuals",
+    title: "Visual & Brand Archive",
     type: "ARCHIVE",
-    industry: "Music, Sport & Fashion",
+    industry: "Brand, UI & Campaigns",
     year: "2020–2025",
     summary:
-      "Archive of brand identities, UI concepts, campaign posters, and fashion photography delivered for independent clients and personal explorations.",
-    services: ["Brand Identity", "Web UI", "Art Direction", "Photography"],
+      "Curated visual & brand archive of digital UI concepts, wordmarks, and campaign art direction created alongside client web work.",
+    services: ["Brand Identity", "Web UI", "Art Direction"],
     cover: arcYarimiDark,
     frames: [
       { id: "arc-7", caption: "Yarimi University — web & brand (dark)", aspect: "wide", artboardId: "arc-yarimi-dark", imageSrc: arcYarimiDark },
       { id: "arc-8", caption: "Yarimi University — web & brand (light)", aspect: "wide", artboardId: "arc-yarimi-light", imageSrc: arcYarimiLight },
       { id: "arc-1", caption: "NICOLE Est. London — brand identity", aspect: "wide", artboardId: "arc-nicole", imageSrc: arcNicole },
-      { id: "arc-2", caption: "Max Verstappen F1 — motorsport poster", aspect: "square", artboardId: "arc-verstappen", imageSrc: arcVerstappen },
       { id: "arc-3", caption: "Adidas Yeezy 500 — e-commerce UI", aspect: "wide", artboardId: "arc-yeezy", imageSrc: arcYeezy },
       { id: "arc-4", caption: "Oculus Rift — product web UI", aspect: "wide", artboardId: "arc-oculus", imageSrc: arcOculus },
       { id: "arc-5", caption: "Porsche Taycan — automotive UI", aspect: "wide", artboardId: "arc-porsche", imageSrc: arcPorsche },
       { id: "arc-6", caption: "Hyundai Ioniq 5 — hero UI concept", aspect: "wide", artboardId: "arc-ioniq", imageSrc: arcIoniq },
+      { id: "arc-2", caption: "Max Verstappen F1 — motorsport poster", aspect: "square", artboardId: "arc-verstappen", imageSrc: arcVerstappen },
       { id: "arc-9", caption: "MightyEVE Sky Campaign", aspect: "wide", artboardId: "arc-sky", imageSrc: arcSkyShoes },
-      { id: "arc-10", caption: "Percy London — tracksuit lookbook (01)", aspect: "square", artboardId: "arc-percy-1", imageSrc: arcPercy1 },
-      { id: "arc-11", caption: "Percy London — tracksuit lookbook (02)", aspect: "square", artboardId: "arc-percy-2", imageSrc: arcPercy2 },
-      { id: "arc-12", caption: "Percy London — hoodie campaign", aspect: "square", artboardId: "arc-percy-3", imageSrc: arcPercy3 },
-      { id: "arc-13", caption: "Urban lookbook — garage shoot", aspect: "wide", artboardId: "arc-garage", imageSrc: arcGarage },
-      { id: "arc-14", caption: "Night editorial — fog portrait", aspect: "wide", artboardId: "arc-fog", imageSrc: arcFog },
-      { id: "arc-15", caption: "Editorial portrait — colour light", aspect: "wide", artboardId: "arc-colour", imageSrc: arcColorLight },
-      { id: "arc-16", caption: "Portrait & event photography (01)", aspect: "wide", artboardId: "arc-photo-1", imageSrc: arcPhoto1 },
-      { id: "arc-17", caption: "Nightlife & crowd photography (02)", aspect: "wide", artboardId: "arc-photo-2", imageSrc: arcPhoto2 },
-      { id: "arc-18", caption: "Mighty Eve Campaign", aspect: "square", artboardId: "arc-still", imageSrc: arcStillLife },
+      { id: "arc-10", caption: "Percy London — campaign lookbook", aspect: "square", artboardId: "arc-percy-1", imageSrc: arcPercy1 },
     ],
   },
 ];

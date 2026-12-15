@@ -439,7 +439,7 @@ export const BentoClusterCanvas: React.FC<BentoClusterCanvasProps> = ({
       {slots.map((slot, index) => {
         const { project } = slot;
         const [f0, f1, f2, f3, f4, f5] = project.frames;
-        const isInterview = project.type === "INTERVIEW BRIEF";
+        const isInterview = project.type === "CONCEPT";
 
         return (
           <div

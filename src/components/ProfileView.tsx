@@ -90,45 +90,46 @@ export const ProfileView: React.FC = () => {
       <div className="grid grid-cols-1 gap-[48px] md:grid-cols-12 md:gap-[24px]">
         {/* Left Bio & Education */}
         <div className="md:col-span-5">
-          <div className="border-t border-[#ed1d30]/20 pt-[14px]">
-            <div className="mono mb-[14px] text-[#ed1d30]/60">About</div>
+          <div className="border-t border-[#ed1d30]/25 pt-[14px]">
+            <div className="mono mb-[14px] text-[#ed1d30]">About</div>
             <p className="work-overview">
-              London-based UI/UX Designer &amp; Engineer bridging brand
-              identity, responsive web systems, and front-end code. Designing
-              products that ship.
+              UI/UX Designer &amp; Engineer building in React, Framer, and
+              WordPress for small studios and independent brands — bridging
+              brand identity, responsive web systems, and production front-end
+              code from London.
             </p>
           </div>
 
-          <div className="mt-[40px] border-t border-[#ed1d30]/20">
-            <div className="flex items-baseline justify-between border-b border-[#ed1d30]/20 py-[12px]">
-              <span className="mono text-[#ed1d30]/60">Education</span>
-              <span className="h3 text-right text-[#ed1d30]">
+          <div className="mt-[40px] border-t border-[#ed1d30]/25">
+            <div className="flex items-baseline justify-between gap-[16px] border-b border-white/15 py-[12px]">
+              <span className="mono text-[#a8a7a1]">Education</span>
+              <span className="h3 whitespace-normal text-right text-[#ebeae6]">
                 MSc Digital Design &amp; Branding (Merit)
               </span>
             </div>
-            <div className="flex items-baseline justify-between border-b border-[#ed1d30]/20 py-[12px]">
-              <span className="mono text-[#ed1d30]/60">University</span>
-              <span className="h3 text-right text-[#ed1d30]">
+            <div className="flex items-baseline justify-between gap-[16px] border-b border-white/15 py-[12px]">
+              <span className="mono text-[#a8a7a1]">University</span>
+              <span className="h3 whitespace-normal text-right text-[#ebeae6]">
                 Brunel University London
               </span>
             </div>
-            <div className="flex items-baseline justify-between border-b border-[#ed1d30]/20 py-[12px]">
-              <span className="mono text-[#ed1d30]/60">Location</span>
-              <span className="h3 text-right text-[#ed1d30]">London, UK</span>
+            <div className="flex items-baseline justify-between gap-[16px] border-b border-white/15 py-[12px]">
+              <span className="mono text-[#a8a7a1]">Location</span>
+              <span className="h3 whitespace-normal text-right text-[#ebeae6]">London, UK</span>
             </div>
             <a
               href="/Denzel_Nwankwo_Digital_Designer_CV.pdf"
               target="_blank"
               rel="noreferrer"
-              className="flex items-center justify-between border-b border-[#ed1d30]/20 py-[14px] transition-opacity hover:opacity-65"
+              className="flex items-center justify-between gap-[16px] border-b border-white/15 py-[14px] transition-opacity hover:opacity-75"
             >
-              <span className="mono text-[#ed1d30]/60">Curriculum Vitae</span>
+              <span className="mono text-[#a8a7a1]">Curriculum Vitae</span>
               <span className="h3 text-[#ed1d30]">Download CV (PDF) ↗</span>
             </a>
           </div>
 
           <figure className="mt-[32px] space-y-[8px]">
-            <div className="aspect-square w-full overflow-hidden border border-[#ed1d30]/20 bg-[#121212]">
+            <div className="aspect-square w-full overflow-hidden border border-white/15 bg-[#121212]">
               <img
                 src={denzelPortrait}
                 alt="Denzel Nwankwo"
@@ -136,7 +137,7 @@ export const ProfileView: React.FC = () => {
                 className="h-full w-full object-cover"
               />
             </div>
-            <figcaption className="mono text-[#ed1d30]/55">
+            <figcaption className="mono text-[#a8a7a1]">
               Denzel Nwankwo — London, UK
             </figcaption>
           </figure>
@@ -144,27 +145,27 @@ export const ProfileView: React.FC = () => {
 
         {/* Right Experience & Capabilities */}
         <div className="md:col-span-7 md:pl-[24px]">
-          <div className="border-t border-[#ed1d30]/20 pt-[14px]">
-            <div className="mono mb-[18px] text-[#ed1d30]/60">Experience</div>
+          <div className="border-t border-[#ed1d30]/25 pt-[14px]">
+            <div className="mono mb-[18px] text-[#ed1d30]">Experience</div>
             <div>
               {EXPERIENCE.map((exp) => (
                 <div
                   key={exp.index}
-                  className="border-t border-[#ed1d30]/20 py-[16px] last:border-b"
+                  className="border-t border-white/15 py-[16px] last:border-b"
                 >
                   <div className="flex flex-wrap items-baseline justify-between gap-[12px]">
-                    <div className="flex items-baseline gap-[16px]">
-                      <span className="mono text-[#ed1d30]/50">
+                    <div className="flex flex-wrap items-baseline gap-[12px]">
+                      <span className="mono text-[#a8a7a1]">
                         {exp.index}
                       </span>
-                      <span className="h3 text-[#ed1d30]">{exp.role}</span>
-                      <span className="mono text-[#ed1d30]/65">
+                      <span className="h3 text-[#ebeae6]">{exp.role}</span>
+                      <span className="mono text-[#a8a7a1]">
                         / {exp.title}
                       </span>
                     </div>
-                    <span className="mono text-[#ed1d30]/55">{exp.period}</span>
+                    <span className="mono text-[#a8a7a1]">{exp.period}</span>
                   </div>
-                  <p className="mt-[10px] pl-[32px] font-sans text-[13px] leading-[1.5] text-[#ed1d30]/75">
+                  <p className="work-body mt-[10px] pl-[32px] text-[#ebeae6]/85">
                     {exp.detail}
                   </p>
                 </div>
@@ -177,7 +178,7 @@ export const ProfileView: React.FC = () => {
             {CAPABILITIES.map((cap) => (
               <div
                 key={cap.label}
-                className="border-t border-[#ed1d30]/20 pt-[14px]"
+                className="border-t border-[#ed1d30]/25 pt-[14px]"
               >
                 <div className="mono mb-[14px] text-[#ed1d30]">
                   {cap.label}
@@ -186,7 +187,7 @@ export const ProfileView: React.FC = () => {
                   {cap.items.map((item) => (
                     <li
                       key={item}
-                      className="font-sans text-[13px] leading-[1.4] text-[#ed1d30]/70"
+                      className="font-sans text-[14px] leading-[1.45] text-[#ebeae6]/85"
                     >
                       {item}
                     </li>

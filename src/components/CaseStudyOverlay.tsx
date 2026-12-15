@@ -16,7 +16,7 @@ interface CaseStudyOverlayProps {
   onClose: () => void;
 }
 
-const GROUPS: ProjectType[] = ["CLIENT", "INTERVIEW BRIEF", "MSC PROJECT", "ARCHIVE"];
+const GROUPS: ProjectType[] = ["CLIENT", "CONCEPT", "MSC PROJECT", "ARCHIVE"];
 
 export const CaseStudyOverlay: React.FC<CaseStudyOverlayProps> = ({
   project,
@@ -51,7 +51,7 @@ export const CaseStudyOverlay: React.FC<CaseStudyOverlayProps> = ({
     return () => window.removeEventListener("keydown", onKeyDown);
   }, [project, dropdownOpen, onClose]);
 
-  const isInterview = project?.type === "INTERVIEW BRIEF";
+  const isInterview = project?.type === "CONCEPT";
 
   return (
     <AnimatePresence>

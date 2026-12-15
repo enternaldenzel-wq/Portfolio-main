@@ -123,21 +123,28 @@ export const WorkDetail: React.FC<WorkDetailProps> = ({
     }
   };
 
-  const isInterview = project?.type === "INTERVIEW BRIEF";
   const nextProject = project
     ? PROJECTS[(PROJECTS.findIndex((p) => p.id === project.id) + 1) % PROJECTS.length]
     : null;
 
   /** Clickable image/video tile (or embedded YouTube player). */
-  const Img: React.FC<{ image: CaseImage; label?: string; ratio?: string }> = ({
+  const Img: React.FC<{
+    image: CaseImage;
+    label?: string;
+    ratio?: string;
+    spanFull?: boolean;
+    fit?: "cover" | "contain";
+  }> = ({
     image,
     label,
     ratio = "aspect-[16/10]",
+    spanFull = false,
+    fit = "cover",
   }) => {
     if (image.kind === "youtube") {
       return (
         <figure className="min-w-0 space-y-[8px] sm:col-span-2">
-          <div className="relative aspect-video w-full overflow-hidden border border-[#ed1d30]/15 bg-[#121212]">
+          <div className="relative aspect-video w-full overflow-hidden border border-white/15 bg-[#121212]">
             <iframe
               src={image.src}
               title={image.caption}
@@ -146,7 +153,7 @@ export const WorkDetail: React.FC<WorkDetailProps> = ({
               className="h-full w-full border-0"
             />
           </div>
-          <figcaption className="mono whitespace-normal leading-[1.45] text-[#ed1d30]/60">
+          <figcaption className="mono whitespace-normal leading-[1.45] text-[#a8a7a1]">
             {image.caption}
           </figcaption>
         </figure>
@@ -154,7 +161,7 @@ export const WorkDetail: React.FC<WorkDetailProps> = ({
     }
 
     return (
-      <figure className="min-w-0 space-y-[8px]">
+      <figure className={`min-w-0 space-y-[8px] ${spanFull ? "sm:col-span-2" : ""}`}>
         <div
           role="button"
           tabIndex={0}
@@ -166,7 +173,7 @@ export const WorkDetail: React.FC<WorkDetailProps> = ({
               setLightbox(indexOf(image));
             }
           }}
-          className={`relative w-full cursor-zoom-in overflow-hidden border border-[#ed1d30]/15 bg-[#121212] transition-opacity hover:opacity-90 ${ratio}`}
+          className={`relative w-full cursor-zoom-in overflow-hidden border border-white/15 bg-[#121212] transition-opacity hover:opacity-90 ${ratio}`}
         >
           {image.kind === "video" ? (
             <video
@@ -183,16 +190,18 @@ export const WorkDetail: React.FC<WorkDetailProps> = ({
               alt={image.caption}
               loading="lazy"
               draggable={false}
-              className="h-full w-full object-contain"
+              className={`h-full w-full ${fit === "contain" ? "object-contain" : "object-cover object-top"}`}
             />
           )}
           {(label || image.kind === "video") && (
-            <span className="mono absolute left-[8px] top-[8px] rounded-[2px] bg-[#0b0b0b]/80 px-[6px] py-[4px] text-[#ed1d30]">
-              {label ?? "MOTION · AE"}
+            <span className="mono absolute left-[10px] top-[10px] rounded-[2px] border border-white/15 bg-[#0b0b0b]/90 px-[8px] py-[4px] text-[#ebeae6]">
+              {label ?? image.badge ?? "MOTION · AE"}
             </span>
           )}
         </div>
-        <figcaption className="mono whitespace-normal leading-[1.45] text-[#ed1d30]/60">{image.caption}</figcaption>
+        <figcaption className="mono whitespace-normal leading-[1.45] text-[#a8a7a1]">
+          {image.caption}
+        </figcaption>
       </figure>
     );
   };
@@ -206,12 +215,12 @@ export const WorkDetail: React.FC<WorkDetailProps> = ({
     return (
       <section
         id={`cs-${id}`}
-        className="grid grid-cols-1 gap-[20px] border-t border-[#ed1d30]/20 pt-[16px] pb-[72px] md:grid-cols-12 md:gap-[24px]"
+        className="grid grid-cols-1 gap-[20px] border-t border-white/15 pt-[20px] pb-[72px] md:grid-cols-12 md:gap-[24px]"
       >
         <div className="md:col-span-3">
           <div className="md:sticky md:top-[96px]">
-            <span className="mono text-[#ed1d30]/50">{meta.n}</span>
-            <h2 className="h3 mt-[8px] text-[#ed1d30]">{meta.label}</h2>
+            <span className="mono text-[#a8a7a1]">{meta.n}</span>
+            <h2 className="h3 mt-[8px] whitespace-normal text-[#ed1d30]">{meta.label}</h2>
           </div>
         </div>
         <div className="space-y-[40px] md:col-span-9">{children}</div>
@@ -224,14 +233,14 @@ export const WorkDetail: React.FC<WorkDetailProps> = ({
   }) => (
     <div className="grid grid-cols-1 gap-[24px] sm:grid-cols-3">
       {metrics.map((m) => (
-        <div key={m.label + m.value} className="border-t border-[#ed1d30]/20 pt-[12px]">
+        <div key={m.label + m.value} className="border-t border-white/15 pt-[14px]">
           <div
-            className="font-bold uppercase leading-[0.9] tracking-[-0.04em] text-[#ed1d30]"
-            style={{ fontSize: "calc(64 * var(--px))" }}
+            className="font-bold uppercase leading-[0.95] tracking-[-0.04em] text-[#ed1d30]"
+            style={{ fontSize: "clamp(42px, calc(58 * var(--px)), 68px)" }}
           >
             {m.value}
           </div>
-          <p className="mono mt-[12px] whitespace-normal leading-[1.5] text-[#ed1d30]/70">
+          <p className="mt-[12px] font-sans text-[14px] leading-[1.55] text-[#ebeae6]/90">
             {m.label}
           </p>
         </div>
@@ -243,9 +252,9 @@ export const WorkDetail: React.FC<WorkDetailProps> = ({
     label,
     children,
   }) => (
-    <div className="max-w-[640px]">
-      <div className="mono mb-[10px] text-[#ed1d30]/60">{label}</div>
-      <p className="work-overview normal-case">{children}</p>
+    <div className="max-w-[680px]">
+      <div className="mono mb-[10px] text-[#ed1d30]">{label}</div>
+      <p className="work-body">{children}</p>
     </div>
   );
 
@@ -267,32 +276,26 @@ export const WorkDetail: React.FC<WorkDetailProps> = ({
         <>
           {/* 01 Hook & Snapshot */}
           <Section id="snapshot">
-            <p className="work-overview max-w-[720px] normal-case">
+            <p className="work-hook max-w-[780px]">
               {snapshot.oneLiner}
             </p>
-            {isInterview && (
-              <p className="mono max-w-[640px] whitespace-normal leading-[1.5] text-[#ed1d30]/55">
-                {INTERVIEW_BRIEF_DISCLAIMER}
-                {project.note ? ` ${project.note}` : ""}
-              </p>
-            )}
             {snapshot.hero.map((h) => (
-              <Img key={h.src} image={h} />
+              <Img key={h.src} image={h} spanFull fit="cover" />
             ))}
             <Metrics metrics={snapshot.results} />
-            <div className="border-t border-[#ed1d30]/20">
+            <div className="border-t border-white/15">
               {spec.map(([k, v], i) => (
                 <div
                   key={k}
-                  className="flex items-start justify-between gap-[24px] border-b border-[#ed1d30]/20 py-[10px]"
+                  className="flex items-start justify-between gap-[24px] border-b border-white/15 py-[12px]"
                 >
-                  <div className="flex shrink-0 items-baseline gap-[20px]">
-                    <span className="mono text-[#ed1d30]/50">
+                  <div className="flex shrink-0 items-baseline gap-[16px]">
+                    <span className="mono text-[#a8a7a1]">
                       {String(i + 1).padStart(2, "0")}
                     </span>
-                    <span className="h3 text-[#ed1d30]/65">{k}</span>
+                    <span className="mono text-[#ed1d30]">{k}</span>
                   </div>
-                  <span className="h3 whitespace-normal text-right leading-[1.25] text-[#ed1d30]">
+                  <span className="font-sans text-[14px] font-medium text-right leading-[1.45] text-[#ebeae6]">
                     {v}
                   </span>
                 </div>
@@ -305,13 +308,13 @@ export const WorkDetail: React.FC<WorkDetailProps> = ({
             <Para label="Why it mattered">{context.why}</Para>
             <Para label="The problem">{context.problem}</Para>
             {context.constraints && (
-              <div className="max-w-[640px]">
-                <div className="mono mb-[10px] text-[#ed1d30]/60">Constraints</div>
-                <ul className="border-t border-[#ed1d30]/20">
+              <div className="max-w-[680px]">
+                <div className="mono mb-[10px] text-[#ed1d30]">Constraints</div>
+                <ul className="border-t border-white/15">
                   {context.constraints.map((c) => (
                     <li
                       key={c}
-                      className="border-b border-[#ed1d30]/20 py-[10px] font-sans text-[14px] leading-[1.45] text-[#ed1d30]/85"
+                      className="border-b border-white/15 py-[11px] font-sans text-[15px] leading-[1.6] text-[#ebeae6]/90"
                     >
                       {c}
                     </li>
@@ -321,8 +324,13 @@ export const WorkDetail: React.FC<WorkDetailProps> = ({
             )}
             {context.before && (
               <div className="grid grid-cols-1 gap-[16px] sm:grid-cols-2">
-                {context.before.map((b) => (
-                  <Img key={b.src} image={b} label="Before" />
+                {context.before.map((b, idx) => (
+                  <Img
+                    key={b.src}
+                    image={b}
+                    label="Before"
+                    spanFull={context.before!.length % 2 === 1 && idx === 0}
+                  />
                 ))}
               </div>
             )}
@@ -332,20 +340,27 @@ export const WorkDetail: React.FC<WorkDetailProps> = ({
           {research && (
             <Section id="research">
               {research.intro && (
-                <p className="work-overview max-w-[720px] normal-case">
+                <p className="work-overview max-w-[720px]">
                   {research.intro}
                 </p>
               )}
               <div className="grid grid-cols-1 gap-[24px] sm:grid-cols-2">
                 {research.insights.map((ins, i) => (
-                  <div key={ins.title} className="border-t border-[#ed1d30]/20 pt-[12px]">
-                    <span className="mono text-[#ed1d30]/50">
+                  <div
+                    key={ins.title}
+                    className={`border-t border-white/15 pt-[14px] ${
+                      research.insights.length % 2 === 1 && i === research.insights.length - 1
+                        ? "sm:col-span-2"
+                        : ""
+                    }`}
+                  >
+                    <span className="mono text-[#a8a7a1]">
                       {String(i + 1).padStart(2, "0")}
                     </span>
-                    <h3 className="h3 mt-[8px] whitespace-normal leading-[1.1] text-[#ed1d30]">
+                    <h3 className="h3 mt-[8px] whitespace-normal leading-[1.32] text-[#ed1d30]">
                       {ins.title}
                     </h3>
-                    <p className="mt-[10px] font-sans text-[14px] leading-[1.5] text-[#ed1d30]/75">
+                    <p className="work-body mt-[10px] text-[#ebeae6]/90">
                       {ins.body}
                     </p>
                   </div>
@@ -353,8 +368,13 @@ export const WorkDetail: React.FC<WorkDetailProps> = ({
               </div>
               {research.visuals && (
                 <div className="grid grid-cols-1 gap-[16px] sm:grid-cols-2">
-                  {research.visuals.map((v) => (
-                    <Img key={v.src} image={v} />
+                  {research.visuals.map((v, idx) => (
+                    <Img
+                      key={v.src}
+                      image={v}
+                      fit="contain"
+                      spanFull={research.visuals!.length % 2 === 1 && idx === 0}
+                    />
                   ))}
                 </div>
               )}
@@ -363,34 +383,80 @@ export const WorkDetail: React.FC<WorkDetailProps> = ({
 
           {/* 04 Process & Key Decisions */}
           <Section id="process">
-            <div className="border-t border-[#ed1d30]/20">
+            <div className="border-t border-white/15">
               {process.decisions.map((d, i) => (
-                <div key={d.title} className="border-b border-[#ed1d30]/20 py-[16px]">
-                  <div className="flex items-baseline gap-[20px]">
-                    <span className="mono text-[#ed1d30]/50">
+                <div key={d.title} className="border-b border-white/15 py-[20px]">
+                  <div className="flex items-baseline gap-[16px]">
+                    <span className="mono text-[#a8a7a1]">
                       {String(i + 1).padStart(2, "0")}
                     </span>
-                    <h3 className="h3 whitespace-normal text-[#ed1d30]">{d.title}</h3>
+                    <h3 className="h3 whitespace-normal leading-[1.32] text-[#ed1d30]">
+                      {d.title}
+                    </h3>
                   </div>
-                  <div className="mt-[12px] grid gap-[10px] pl-[32px] font-sans text-[14px] leading-[1.5] md:grid-cols-[110px_1fr]">
-                    <span className="mono text-[#ed1d30]/50">Chose</span>
-                    <span className="text-[#ed1d30]/90">{d.chose}</span>
-                    <span className="mono text-[#ed1d30]/50">Because</span>
-                    <span className="text-[#ed1d30]/75">{d.because}</span>
+                  <div className="mt-[14px] grid gap-[10px] pl-[32px] font-sans text-[15px] leading-[1.6] md:grid-cols-[110px_1fr]">
+                    <span className="mono pt-[3px] text-[#a8a7a1]">Chose</span>
+                    <span className="text-[#ebeae6]">{d.chose}</span>
+                    <span className="mono pt-[3px] text-[#a8a7a1]">Because</span>
+                    <span className="text-[#ebeae6]/85">{d.because}</span>
                     {d.tradeoff && (
                       <>
-                        <span className="mono text-[#ed1d30]/50">Trade-off</span>
-                        <span className="text-[#ed1d30]/75">{d.tradeoff}</span>
+                        <span className="mono pt-[3px] text-[#a8a7a1]">Trade-off</span>
+                        <span className="text-[#ebeae6]/80">{d.tradeoff}</span>
                       </>
                     )}
                   </div>
                 </div>
               ))}
             </div>
+
+            {/* Technical Architecture Diagram: Stripe -> WordPress Member ID Sync (Anubis Fitness) */}
+            {project.id === "anubis-fitness" && (
+              <div className="border border-white/15 bg-[#111111] p-[20px] md:p-[24px]">
+                <div className="mono mb-[16px] text-[#ed1d30]">
+                  Engineering Fix — Stripe to WordPress Member ID Mapping
+                </div>
+                <div className="grid grid-cols-1 gap-[16px] md:grid-cols-2">
+                  <div className="border border-white/10 bg-[#0b0b0b] p-[16px]">
+                    <div className="mono mb-[10px] text-[#a8a7a1]">Before (Broken Sync)</div>
+                    <div className="flex flex-wrap items-center gap-[8px] font-mono text-[12px] text-[#ebeae6]">
+                      <span className="rounded-[2px] border border-white/20 px-[8px] py-[4px]">Stripe Paid</span>
+                      <span className="text-[#a8a7a1]">→</span>
+                      <span className="rounded-[2px] border border-[#ed1d30]/60 bg-[#ed1d30]/15 px-[8px] py-[4px] text-[#ed1d30]">member_id dropped</span>
+                      <span className="text-[#a8a7a1]">→</span>
+                      <span className="rounded-[2px] border border-white/20 px-[8px] py-[4px] text-[#a8a7a1]">WP: Inactive</span>
+                    </div>
+                    <p className="mt-[12px] font-sans text-[13px] leading-[1.55] text-[#a8a7a1]">
+                      Members paid in Stripe, but the generated account Member ID wasn&apos;t carried into WordPress — leaving paid members listed as inactive.
+                    </p>
+                  </div>
+                  <div className="border border-white/15 bg-[#0b0b0b] p-[16px]">
+                    <div className="mono mb-[10px] text-[#ed1d30]">After (Mapped Sync)</div>
+                    <div className="flex flex-wrap items-center gap-[8px] font-mono text-[12px] text-[#ebeae6]">
+                      <span className="rounded-[2px] border border-white/20 px-[8px] py-[4px]">Stripe Paid</span>
+                      <span className="text-[#a8a7a1]">→</span>
+                      <span className="rounded-[2px] border border-emerald-400/50 bg-emerald-500/15 px-[8px] py-[4px] text-emerald-300">member_id mapped</span>
+                      <span className="text-[#a8a7a1]">→</span>
+                      <span className="rounded-[2px] border border-emerald-400/50 bg-emerald-500/15 px-[8px] py-[4px] text-emerald-300">WP: Active</span>
+                    </div>
+                    <p className="mt-[12px] font-sans text-[13px] leading-[1.55] text-[#ebeae6]/90">
+                      Traced Stripe payloads against WordPress member records and restored Member ID mapping so renewals and new sign-ups activate automatically.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            )}
+
             {process.visuals && (
               <div className="grid grid-cols-1 gap-[16px] sm:grid-cols-2">
-                {process.visuals.map((v) => (
-                  <Img key={v.src} image={v} ratio="aspect-[4/5]" />
+                {process.visuals.map((v, idx) => (
+                  <Img
+                    key={v.src}
+                    image={v}
+                    ratio="aspect-[4/3]"
+                    fit="contain"
+                    spanFull={process.visuals!.length % 2 === 1 && idx === process.visuals!.length - 1}
+                  />
                 ))}
               </div>
             )}
@@ -400,35 +466,78 @@ export const WorkDetail: React.FC<WorkDetailProps> = ({
           <Section id="solution">
             {solution.before && solution.after && (
               <div className="grid grid-cols-1 gap-[16px] sm:grid-cols-2">
-                <Img image={solution.before} label="Before" />
-                <Img image={solution.after} label="After" />
+                <Img image={solution.before} label="Before" fit="cover" />
+                <Img image={solution.after} label="After" fit="cover" />
               </div>
             )}
-            <div className="border-t border-[#ed1d30]/20">
+            <div className="border-t border-white/15">
               {solution.choices.map((c, i) => (
                 <div
                   key={c.choice}
-                  className="grid gap-[8px] border-b border-[#ed1d30]/20 py-[14px] md:grid-cols-[1fr_1fr] md:gap-[24px]"
+                  className="grid gap-[10px] border-b border-white/15 py-[16px] md:grid-cols-[1fr_1fr] md:gap-[24px]"
                 >
                   <div className="flex items-baseline gap-[16px]">
-                    <span className="mono text-[#ed1d30]/50">
+                    <span className="mono text-[#a8a7a1]">
                       {String(i + 1).padStart(2, "0")}
                     </span>
-                    <span className="h3 whitespace-normal leading-[1.2] text-[#ed1d30]">
+                    <span className="h3 whitespace-normal leading-[1.32] text-[#ed1d30]">
                       {c.choice}
                     </span>
                   </div>
-                  <p className="font-sans text-[14px] leading-[1.5] text-[#ed1d30]/75">
-                    <span className="mono mr-[8px] text-[#ed1d30]/50">Solves</span>
+                  <p className="work-body text-[#ebeae6]/90">
+                    <span className="mono mr-[10px] text-[#a8a7a1]">Solves</span>
                     {c.solves}
                   </p>
                 </div>
               ))}
             </div>
+
+            {/* WCAG AA/AAA Contrast Proof for THIS IS MIGRAINE. */}
+            {project.id === "this-is-migraine" && (
+              <div className="border border-white/15 bg-[#111111] p-[20px]">
+                <div className="mono mb-[14px] text-[#ed1d30]">
+                  Accessibility Verification — WCAG Contrast Ratios (Low-Glare Palette)
+                </div>
+                <div className="grid grid-cols-1 gap-[12px] sm:grid-cols-3">
+                  {[
+                    { bg: "#0B1A33", fg: "#FFFFFF", name: "Deep Navy", ratio: "17.2:1 · AAA" },
+                    { bg: "#1B365D", fg: "#FFFFFF", name: "Clinical Navy", ratio: "11.8:1 · AAA" },
+                    { bg: "#2C5282", fg: "#FFFFFF", name: "Calm Blue", ratio: "7.9:1 · AAA" },
+                  ].map((s) => (
+                    <div
+                      key={s.name}
+                      className="flex flex-col justify-between border border-white/15 p-[14px]"
+                      style={{ backgroundColor: s.bg, color: s.fg }}
+                    >
+                      <span className="font-sans text-[14px] font-semibold">{s.name} ({s.bg})</span>
+                      <span className="mt-[10px] font-mono text-[12px] opacity-90">
+                        White text · {s.ratio}
+                      </span>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            )}
+
             <div className="grid grid-cols-1 gap-[16px] sm:grid-cols-2">
-              {solution.visuals.map((v) => (
-                <Img key={v.src} image={v} />
-              ))}
+              {solution.visuals.map((v, idx) => {
+                const isFullMedia = v.kind === "youtube" || v.kind === "video";
+                const regularImgs = solution.visuals.filter(
+                  (item) => item.kind !== "youtube" && item.kind !== "video"
+                );
+                const isOrphan =
+                  !isFullMedia &&
+                  regularImgs.length % 2 === 1 &&
+                  v === regularImgs[regularImgs.length - 1];
+                return (
+                  <Img
+                    key={v.src + idx}
+                    image={v}
+                    spanFull={isFullMedia || isOrphan}
+                    fit="cover"
+                  />
+                );
+              })}
             </div>
           </Section>
 
@@ -436,13 +545,13 @@ export const WorkDetail: React.FC<WorkDetailProps> = ({
           <Section id="impact">
             <Metrics metrics={impact.metrics} />
             {impact.qualitative && (
-              <div className="max-w-[640px]">
-                <div className="mono mb-[10px] text-[#ed1d30]/60">Qualitative wins</div>
-                <ul className="border-t border-[#ed1d30]/20">
+              <div className="max-w-[680px]">
+                <div className="mono mb-[10px] text-[#ed1d30]">Key takeaways &amp; outcomes</div>
+                <ul className="border-t border-white/15">
                   {impact.qualitative.map((q) => (
                     <li
                       key={q}
-                      className="border-b border-[#ed1d30]/20 py-[10px] font-sans text-[14px] leading-[1.45] text-[#ed1d30]/85"
+                      className="border-b border-white/15 py-[11px] font-sans text-[15px] leading-[1.6] text-[#ebeae6]/90"
                     >
                       {q}
                     </li>
@@ -450,17 +559,16 @@ export const WorkDetail: React.FC<WorkDetailProps> = ({
                 </ul>
               </div>
             )}
-            {impact.honest && <Para label="Honest note">{impact.honest}</Para>}
             {impact.next && (
-              <div className="max-w-[640px]">
-                <div className="mono mb-[10px] text-[#ed1d30]/60">
-                  What I'd do next
+              <div className="max-w-[680px]">
+                <div className="mono mb-[10px] text-[#ed1d30]">
+                  What I&apos;d do next
                 </div>
-                <ul className="border-t border-[#ed1d30]/20">
+                <ul className="border-t border-white/15">
                   {impact.next.map((n) => (
                     <li
                       key={n}
-                      className="border-b border-[#ed1d30]/20 py-[10px] font-sans text-[14px] leading-[1.45] text-[#ed1d30]/85"
+                      className="border-b border-white/15 py-[11px] font-sans text-[15px] leading-[1.6] text-[#ebeae6]/90"
                     >
                       {n}
                     </li>
@@ -468,15 +576,20 @@ export const WorkDetail: React.FC<WorkDetailProps> = ({
                 </ul>
               </div>
             )}
+            {impact.honest && (
+              <p className="max-w-[680px] border-t border-white/10 pt-[14px] font-sans text-[13px] leading-[1.6] text-[#a8a7a1]">
+                {impact.honest}
+              </p>
+            )}
             {nextProject && (
               <button
                 type="button"
                 onClick={() => onSelectProject(nextProject)}
-                className="group flex w-full items-center justify-between border-y border-[#ed1d30]/20 py-[18px] text-left transition-opacity hover:opacity-65"
+                className="group flex w-full items-center justify-between border-y border-white/15 py-[18px] text-left transition-opacity hover:opacity-75"
               >
                 <div className="flex items-baseline gap-[20px]">
-                  <span className="mono text-[#ed1d30]/50">NEXT</span>
-                  <span className="h3 text-[#ed1d30]">{nextProject.title}</span>
+                  <span className="mono text-[#a8a7a1]">NEXT</span>
+                  <span className="h3 text-[#ebeae6] group-hover:text-[#ed1d30]">{nextProject.title}</span>
                 </div>
                 <span className="h3 text-[#ed1d30]">↗</span>
               </button>
@@ -503,7 +616,7 @@ export const WorkDetail: React.FC<WorkDetailProps> = ({
                     setLightbox(idx);
                   }
                 }}
-                className="aspect-[16/10] w-full cursor-zoom-in overflow-hidden border border-[#ed1d30]/15 bg-[#121212] transition-opacity hover:opacity-90"
+                className="aspect-[16/10] w-full cursor-zoom-in overflow-hidden border border-white/15 bg-[#121212] transition-opacity hover:opacity-90"
               >
                 {frame.imageSrc ? (
                   <img
@@ -517,24 +630,18 @@ export const WorkDetail: React.FC<WorkDetailProps> = ({
                   <ProjectTileVisual frame={frame} size="gallery" />
                 )}
               </div>
-              <figcaption className="mono whitespace-normal leading-[1.45] text-[#ed1d30]/60">
+              <figcaption className="mono whitespace-normal leading-[1.45] text-[#a8a7a1]">
                 {String(idx + 1).padStart(2, "0")} / {frame.caption}
               </figcaption>
             </figure>
           ))}
         </div>
         <aside className="w-full md:sticky md:top-[84px] md:w-[32%] md:pl-[12px]">
-          <div className="border-t border-[#ed1d30]/20 pt-[14px]">
-            <div className="mono mb-[14px] text-[#ed1d30]/60">Overview</div>
-            <p className="work-overview normal-case">{project.summary}</p>
-            {isInterview && (
-              <p className="mono mt-[16px] whitespace-normal leading-[1.5] text-[#ed1d30]/55">
-                {INTERVIEW_BRIEF_DISCLAIMER}
-                {project.note ? ` ${project.note}` : ""}
-              </p>
-            )}
+          <div className="border-t border-[#ed1d30]/25 pt-[14px]">
+            <div className="mono mb-[14px] text-[#ed1d30]">Overview</div>
+            <p className="work-body">{project.summary}</p>
           </div>
-          <div className="mt-[32px] border-t border-[#ed1d30]/20">
+          <div className="mt-[32px] border-t border-white/15">
             {[
               ["Type", project.type],
               ["Industry", project.industry],
@@ -543,10 +650,10 @@ export const WorkDetail: React.FC<WorkDetailProps> = ({
             ].map(([k, v]) => (
               <div
                 key={k}
-                className="flex items-start justify-between gap-[24px] border-b border-[#ed1d30]/20 py-[10px]"
+                className="flex items-start justify-between gap-[24px] border-b border-white/15 py-[12px]"
               >
-                <span className="h3 text-[#ed1d30]/65">{k}</span>
-                <span className="h3 whitespace-normal text-right leading-[1.2] text-[#ed1d30]">
+                <span className="mono text-[#a8a7a1]">{k}</span>
+                <span className="font-sans text-[14px] font-medium text-right leading-[1.4] text-[#ebeae6]">
                   {v}
                 </span>
               </div>
