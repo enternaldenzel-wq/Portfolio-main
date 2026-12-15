@@ -281,7 +281,7 @@ export const PROJECTS: ProjectItem[] = [
       { id: "arc-4", caption: "Oculus Rift — product web UI", aspect: "wide", artboardId: "arc-oculus", imageSrc: arcOculus },
       { id: "arc-5", caption: "Porsche Taycan — automotive UI", aspect: "wide", artboardId: "arc-porsche", imageSrc: arcPorsche },
       { id: "arc-6", caption: "Hyundai Ioniq 5 — hero UI concept", aspect: "wide", artboardId: "arc-ioniq", imageSrc: arcIoniq },
-      { id: "arc-9", caption: "Percy London — footwear sky campaign", aspect: "wide", artboardId: "arc-sky", imageSrc: arcSkyShoes },
+      { id: "arc-9", caption: "MightyEVE Sky Campaign", aspect: "wide", artboardId: "arc-sky", imageSrc: arcSkyShoes },
       { id: "arc-10", caption: "Percy London — tracksuit lookbook (01)", aspect: "square", artboardId: "arc-percy-1", imageSrc: arcPercy1 },
       { id: "arc-11", caption: "Percy London — tracksuit lookbook (02)", aspect: "square", artboardId: "arc-percy-2", imageSrc: arcPercy2 },
       { id: "arc-12", caption: "Percy London — hoodie campaign", aspect: "square", artboardId: "arc-percy-3", imageSrc: arcPercy3 },
