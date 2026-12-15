@@ -290,7 +290,7 @@ export const PROJECTS: ProjectItem[] = [
       { id: "arc-15", caption: "Editorial portrait — colour light", aspect: "wide", artboardId: "arc-colour", imageSrc: arcColorLight },
       { id: "arc-16", caption: "Portrait & event photography (01)", aspect: "wide", artboardId: "arc-photo-1", imageSrc: arcPhoto1 },
       { id: "arc-17", caption: "Nightlife & crowd photography (02)", aspect: "wide", artboardId: "arc-photo-2", imageSrc: arcPhoto2 },
-      { id: "arc-18", caption: "Studio still life — detail study", aspect: "square", artboardId: "arc-still", imageSrc: arcStillLife },
+      { id: "arc-18", caption: "Mighty Eve Campaign", aspect: "square", artboardId: "arc-still", imageSrc: arcStillLife },
     ],
   },
 ];
