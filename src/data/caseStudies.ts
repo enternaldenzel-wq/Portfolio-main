@@ -21,6 +21,13 @@ import sbOld3 from "@/assets/saddington/sb-old-3.png";
 import sbSketch1 from "@/assets/saddington/sb-sketch-1.jpg";
 import sbSketch2 from "@/assets/saddington/sb-sketch-2.jpg";
 import sbHorizontalGallery from "@/assets/saddington/sb-horizontal-gallery.mp4";
+import roseOffline from "@/assets/rose-studio/stream-offline.png";
+import roseBanner from "@/assets/rose-studio/kick-banner.png";
+import roseTiktok from "@/assets/rose-studio/starting-soon-tiktok.png";
+import roseStartingSoon from "@/assets/rose-studio/starting-soon.mp4";
+import roseStartingQr from "@/assets/rose-studio/starting-qr.mp4";
+import rosePaused from "@/assets/rose-studio/stream-paused.mp4";
+import roseStinger from "@/assets/rose-studio/stinger.mp4";
 import hhgLanding from "@/assets/hitchhikers/landing-page.png";
 import hhgAbout from "@/assets/hitchhikers/about-the-show.png";
 import hhgCreatives from "@/assets/hitchhikers/creatives.png";
@@ -367,6 +374,132 @@ export const CASE_STUDIES: Record<string, CaseStudy> = {
         "Copy was partly AI-assisted at the client's request. Design and Framer build were mine.",
       next: [
         "Rethink the structure of individual project pages to push for a fresher, more distinctive layout while staying on-brand for Saddington Baynes.",
+      ],
+    },
+  },
+  "rose-studio": {
+    snapshot: {
+      oneLiner:
+        "Designed and animated a multi-platform live broadcast package for MixedByRosé, a London mixing and mastering engineer — turning a plain stream into a distinctive, high-retention visual identity in one week.",
+      role: "Brand & Motion Designer — broadcast identity, static scenes & After Effects motion",
+      timeline: "1 week (2026)",
+      platform: "Live Broadcast · Kick & TikTok Live · After Effects, Photoshop & Illustrator",
+      team: "Solo designer working directly with the client (MixedByRosé)",
+      results: [
+        { value: "1wk", label: "End-to-end delivery from visual direction to animated broadcast pack" },
+        { value: "7", label: "Static & animated scenes across 16:9 widescreen and 9:16 vertical formats" },
+        { value: "2", label: "Platform-tailored visual directions: purple/black for TikTok & red/black for Kick" },
+      ],
+      hero: [
+        {
+          src: rosePaused,
+          caption: "Stream On Pause — animated studio headphones & monochrome console",
+          kind: "video",
+          badge: "MOTION · AE",
+        },
+      ],
+    },
+    context: {
+      why: "MixedByRosé is a London-based mixing and mastering engineer who streams live studio sessions. In a crowded music-production streaming space, the channel needed an unmistakable visual presence the moment viewers clicked in.",
+      problem:
+        "The existing stream lacked personality and visual differentiation — generic holding screens and bare transitions made it easy for viewers to drop off before sessions started or during breaks.",
+      constraints: [
+        "1-week turnaround from concept to export-ready OBS / streaming files",
+        "Had to work seamlessly across both 9:16 vertical streams (TikTok Live) and 16:9 desktop streams (Kick)",
+        "Visual language needed to feel authentic to an audio engineering studio rather than generic gamer overlays",
+      ],
+    },
+    research: {
+      intro:
+        "I audited live music-production and creator broadcasts to identify how top channels hold attention during pre-stream countdowns, mid-session pauses, and scene switches without feeling cluttered.",
+      insights: [
+        {
+          title: "Audio-studio authenticity over gamer tropes",
+          body: "Drawing on my own background as a music producer, I wove real mixing and mastering terminology (like 'WARNING: BROADCAST OVER -6 LUFS'), console photography, and studio headphones into the graphics so the stream spoke authentically to producers and engineers.",
+        },
+        {
+          title: "Motion holds attention during dead air",
+          body: "Static holding screens lose viewers fast — subtle continuous motion on Starting Soon, Pause, and Stinger transitions keeps the broadcast feeling live and intentional even between takes.",
+        },
+      ],
+    },
+    process: {
+      decisions: [
+        {
+          title: "Producer-native visual language",
+          chose: "Anchor the copy and micro-details in authentic mixing and mastering terminology (including 'WARNING: BROADCAST OVER -6 LUFS') paired with real studio hardware.",
+          because: "As a producer myself, I wanted the broadcast to feel rooted in the mixing/mastering world rather than borrowing generic gaming templates.",
+        },
+        {
+          title: "Platform-tailored visual evolution (TikTok → Kick)",
+          chose: "Keep the bold purple-and-black kinetic system for TikTok Live, then evolve the direction to monochrome studio photography with red-and-black accents after revisions to expand onto Kick.",
+          because: "Tailoring each palette to its platform gave TikTok vertical feeds high-energy thumb-stopping contrast while giving Kick streams a grittier, studio-first identity.",
+        },
+        {
+          title: "3D headphone stinger & rotating pause loop",
+          chose: "Build a custom headphone wipe stinger transition and a looping animated Stream On Pause screen in After Effects.",
+          because: "Scene switches feel like a cohesive TV-grade broadcast rather than abrupt OBS cuts.",
+        },
+        {
+          title: "Dual-aspect system (9:16 & 16:9)",
+          chose: "Adapt the Starting Soon kinetic ticker and QR-code hand-off across both vertical TikTok Live (9:16) and widescreen (16:9) ratios.",
+          because: "Lets MixedByRosé broadcast across both TikTok Live and Kick without rebuilding layouts per stream.",
+        },
+      ],
+      visuals: [
+        { src: roseBanner, caption: "Kick channel banner — Live Every Thursday" },
+        { src: roseOffline, caption: "Stream Offline — studio console & geometric monogram" },
+      ],
+    },
+    solution: {
+      choices: [
+        {
+          choice: "Kinetic 'Starting Soon' & QR-code transition loops",
+          solves: "Captures viewer attention during pre-stream countdowns and funnels mobile/TikTok audiences directly to socials and links.",
+        },
+        {
+          choice: "Animated 'Stream On Pause' & headphone stinger transition",
+          solves: "Eliminates dead-air drop-off during studio breaks and makes every scene switch feel intentional and on-brand.",
+        },
+        {
+          choice: "Unified Kick & TikTok Live static + motion kit",
+          solves: "Gives MixedByRosé a plug-and-play broadcast identity — purple & black for TikTok Live, red & black for Kick — ready for weekly Thursday streams.",
+        },
+      ],
+      visuals: [
+        {
+          src: roseStartingSoon,
+          caption: "Starting Soon — 16:9 kinetic broadcast loop",
+          kind: "video",
+          badge: "MOTION · AE",
+        },
+        {
+          src: roseStinger,
+          caption: "Stinger transition — studio headphone wipe",
+          kind: "video",
+          badge: "STINGER · AE",
+        },
+        {
+          src: roseStartingQr,
+          caption: "TikTok Live (9:16) — Starting Soon to QR code animation",
+          kind: "video",
+          badge: "9:16 · TIKTOK",
+        },
+        { src: roseTiktok, caption: "TikTok Live — static Starting Soon layout" },
+        { src: roseOffline, caption: "Channel offline holding screen" },
+      ],
+    },
+    impact: {
+      metrics: [
+        { value: "1wk", label: "Full static & animated broadcast package delivered in AE, PS & AI" },
+        { value: "7", label: "Export-ready OBS & TikTok Live scenes shipped to the client" },
+      ],
+      qualitative: [
+        "Gave MixedByRosé a distinct, studio-authentic broadcast identity built specifically for a London mixing and mastering engineer.",
+        "Delivered modular After Effects templates and lightweight exports ready for immediate weekly Thursday streams.",
+      ],
+      next: [
+        "Add live audio-reactive spectrum overlays and custom lower-third track-credit cards for guest artists.",
       ],
     },
   },

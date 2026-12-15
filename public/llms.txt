@@ -29,6 +29,11 @@
 - **Role:** Web & Digital Designer (Contract) — sitemap, layout, hierarchy, navigation, 6-module Framer component system & build (3D/CGI assets supplied by studio).
 - **Impact:** Launched live on saddingtonbaynes.com across 6 responsive Framer pages; horizontal project gallery adopted as the studio's standard for 3D and CGI work.
 
+### 3. Rosé's Studio (Client · Audio & Live Broadcast · 2026)
+- **URL:** /work/rose-studio
+- **Role:** Brand & Motion Designer — broadcast identity, static scenes & After Effects motion (After Effects, Photoshop, Illustrator)
+- **Impact:** Delivered a 7-asset live broadcast package in 1 week tailored for TikTok Live (purple/black) and Kick (red/black).
+
 ## Concept Projects
 
 ### 3. The Silver King Club (Concept · Luxury Hospitality · 2026)

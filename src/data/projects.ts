@@ -15,6 +15,11 @@ import sbNew3 from "@/assets/saddington/sb-new-3.png";
 import sbNew4 from "@/assets/saddington/sb-new-4.png";
 import sbNew5 from "@/assets/saddington/sb-new-5.png";
 import sbNew6 from "@/assets/saddington/sb-new-6.png";
+import roseOffline from "@/assets/rose-studio/stream-offline.png";
+import roseBanner from "@/assets/rose-studio/kick-banner.png";
+import roseTiktok from "@/assets/rose-studio/starting-soon-tiktok.png";
+import rosePaused from "@/assets/rose-studio/stream-paused.mp4";
+import roseStartingSoon from "@/assets/rose-studio/starting-soon.mp4";
 import hhgLanding from "@/assets/hitchhikers/landing-page.png";
 import hhgAbout from "@/assets/hitchhikers/about-the-show.png";
 import hhgCreatives from "@/assets/hitchhikers/creatives.png";
@@ -207,6 +212,27 @@ export const PROJECTS: ProjectItem[] = [
         artboardId: "sb-gallery",
         imageSrc: sbNew6,
       },
+    ],
+  },
+  {
+    id: "rose-studio",
+    title: "Rosé's Studio",
+    type: "CLIENT",
+    industry: "Audio & Live Broadcast",
+    year: "2026",
+    summary:
+      "Complete live-stream brand identity and motion broadcast package for MixedByRosé, a London mixing and mastering engineer — built in one week using After Effects, Photoshop, and Illustrator.",
+    impact: "7-asset broadcast package delivered in 1 week across TikTok Live (purple/black) & Kick (red/black).",
+    services: ["Motion Design", "Brand Identity", "After Effects", "Photoshop & Illustrator"],
+    cover: roseOffline,
+    coverVideo: rosePaused,
+    coverBg: "linear-gradient(145deg, #1a0b24 0%, #0b0b0b 65%)",
+    frames: [
+      { id: "rs-1", caption: "Stream On Pause — animated studio headphones loop", aspect: "wide", artboardId: "rs-paused", videoSrc: rosePaused, imageSrc: roseOffline },
+      { id: "rs-2", caption: "Starting Soon — 16:9 kinetic broadcast loop", aspect: "wide", artboardId: "rs-starting", videoSrc: roseStartingSoon, imageSrc: roseOffline },
+      { id: "rs-3", caption: "Stream Offline — monochrome console & red wordmark", aspect: "wide", artboardId: "rs-offline", imageSrc: roseOffline },
+      { id: "rs-4", caption: "Kick channel banner — Live Every Thursday", aspect: "wide", artboardId: "rs-banner", imageSrc: roseBanner },
+      { id: "rs-5", caption: "TikTok Live — 9:16 Starting Soon layout", aspect: "square", artboardId: "rs-tiktok", imageSrc: roseTiktok },
     ],
   },
   {
