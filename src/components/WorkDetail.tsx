@@ -18,7 +18,7 @@ interface WorkDetailProps {
 interface LightboxItem {
   src?: string;
   caption: string;
-  kind?: "image" | "video";
+  kind?: "image" | "video" | "youtube";
   frame?: ProjectMediaFrame;
 }
 
@@ -62,7 +62,9 @@ export const WorkDetail: React.FC<WorkDetailProps> = ({
       ...(study.solution.after ? [study.solution.after] : []),
       ...study.solution.visuals,
     ];
-    return list.map((i) => ({ src: i.src, caption: i.caption, kind: i.kind }));
+    return list
+      .filter((i) => i.kind !== "youtube")
+      .map((i) => ({ src: i.src, caption: i.caption, kind: i.kind }));
   }, [project, study]);
 
   const indexOf = (img: CaseImage) =>
@@ -126,53 +128,74 @@ export const WorkDetail: React.FC<WorkDetailProps> = ({
     ? PROJECTS[(PROJECTS.findIndex((p) => p.id === project.id) + 1) % PROJECTS.length]
     : null;
 
-  /** Clickable image tile that opens the fullscreen viewer. */
+  /** Clickable image/video tile (or embedded YouTube player). */
   const Img: React.FC<{ image: CaseImage; label?: string; ratio?: string }> = ({
     image,
     label,
     ratio = "aspect-[16/10]",
-  }) => (
-    <figure className="min-w-0 space-y-[8px]">
-      <div
-        role="button"
-        tabIndex={0}
-        aria-label={`View fullscreen: ${image.caption}`}
-        onClick={() => setLightbox(indexOf(image))}
-        onKeyDown={(e) => {
-          if (e.key === "Enter" || e.key === " ") {
-            e.preventDefault();
-            setLightbox(indexOf(image));
-          }
-        }}
-        className={`relative w-full cursor-zoom-in overflow-hidden border border-[#ed1d30]/15 bg-[#121212] transition-opacity hover:opacity-90 ${ratio}`}
-      >
-        {image.kind === "video" ? (
-          <video
-            src={image.src}
-            autoPlay
-            loop
-            muted
-            playsInline
-            className="h-full w-full object-contain"
-          />
-        ) : (
-          <img
-            src={image.src}
-            alt={image.caption}
-            loading="lazy"
-            draggable={false}
-            className="h-full w-full object-contain"
-          />
-        )}
-        {(label || image.kind === "video") && (
-          <span className="mono absolute left-[8px] top-[8px] rounded-[2px] bg-[#0b0b0b]/80 px-[6px] py-[4px] text-[#ed1d30]">
-            {label ?? "MOTION · AE"}
-          </span>
-        )}
-      </div>
-      <figcaption className="mono whitespace-normal leading-[1.45] text-[#ed1d30]/60">{image.caption}</figcaption>
-    </figure>
-  );
+  }) => {
+    if (image.kind === "youtube") {
+      return (
+        <figure className="min-w-0 space-y-[8px] sm:col-span-2">
+          <div className="relative aspect-video w-full overflow-hidden border border-[#ed1d30]/15 bg-[#121212]">
+            <iframe
+              src={image.src}
+              title={image.caption}
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowFullScreen
+              className="h-full w-full border-0"
+            />
+          </div>
+          <figcaption className="mono whitespace-normal leading-[1.45] text-[#ed1d30]/60">
+            {image.caption}
+          </figcaption>
+        </figure>
+      );
+    }
+
+    return (
+      <figure className="min-w-0 space-y-[8px]">
+        <div
+          role="button"
+          tabIndex={0}
+          aria-label={`View fullscreen: ${image.caption}`}
+          onClick={() => setLightbox(indexOf(image))}
+          onKeyDown={(e) => {
+            if (e.key === "Enter" || e.key === " ") {
+              e.preventDefault();
+              setLightbox(indexOf(image));
+            }
+          }}
+          className={`relative w-full cursor-zoom-in overflow-hidden border border-[#ed1d30]/15 bg-[#121212] transition-opacity hover:opacity-90 ${ratio}`}
+        >
+          {image.kind === "video" ? (
+            <video
+              src={image.src}
+              autoPlay
+              loop
+              muted
+              playsInline
+              className="h-full w-full object-contain"
+            />
+          ) : (
+            <img
+              src={image.src}
+              alt={image.caption}
+              loading="lazy"
+              draggable={false}
+              className="h-full w-full object-contain"
+            />
+          )}
+          {(label || image.kind === "video") && (
+            <span className="mono absolute left-[8px] top-[8px] rounded-[2px] bg-[#0b0b0b]/80 px-[6px] py-[4px] text-[#ed1d30]">
+              {label ?? "MOTION · AE"}
+            </span>
+          )}
+        </div>
+        <figcaption className="mono whitespace-normal leading-[1.45] text-[#ed1d30]/60">{image.caption}</figcaption>
+      </figure>
+    );
+  };
 
   /** Section wrapper: sticky number + label on the left, content on the right. */
   const Section: React.FC<{

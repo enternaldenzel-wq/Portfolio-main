@@ -69,7 +69,7 @@ import sauceAudio from "@/assets/the-sauce/sauce-audio-ableton.jpg";
 export interface CaseImage {
   src: string;
   caption: string;
-  kind?: "image" | "video";
+  kind?: "image" | "video" | "youtube";
 }
 
 export interface CaseMetric {
@@ -806,6 +806,7 @@ export const CASE_STUDIES: Record<string, CaseStudy> = {
         },
       ],
       visuals: [
+        { src: "https://www.youtube.com/embed/RmuazlDAbgQ?rel=0", caption: "The Sauce — final 1-minute promotional film", kind: "youtube" },
         { src: sauceShootDay, caption: "Shoot day — hero prop & set stills" },
         { src: sauceEditing, caption: "Premiere Pro — S-Log3 colour grade" },
         { src: sauceAudio, caption: "Ableton Live 12 Lite — score & mix" },
@@ -821,7 +822,7 @@ export const CASE_STUDIES: Record<string, CaseStudy> = {
         "What I'd improve next: layer more bespoke Foley sound effects for physical actions and expand Sarah's character arc with an extra visual beat.",
       ],
       honest:
-        "Academic MSc project completed for Brunel University London (Digital Media Technologies, January 2025). The final 1-minute film (116 MB master) is archived offline; the report spreads above capture the full production pipeline.",
+        "Academic MSc project completed for Brunel University London (Digital Media Technologies, January 2025). Watch the final 1-minute film above alongside the full 22-page production report spreads.",
     },
   },
 };
