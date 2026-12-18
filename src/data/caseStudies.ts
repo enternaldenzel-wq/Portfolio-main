@@ -139,7 +139,7 @@ export const CASE_STUDIES: Record<string, CaseStudy> = {
       oneLiner:
         "Redesigned and rebuilt a Stanmore gym's website end to end, replacing a bare-bones template with a bespoke industrial identity and a rebuilt membership flow.",
       role: "Web & Digital Designer — design and front-end development",
-      timeline: "January 2026 — Present",
+      timeline: "January 2026 — October 2026",
       platform: "Responsive website · WordPress with custom HTML, CSS & React · Stripe",
       team: "Solo designer & front-end developer, reporting directly to the gym owner",
       results: [

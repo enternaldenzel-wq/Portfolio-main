@@ -7,7 +7,7 @@ const EXPERIENCE = [
     index: "01",
     role: "Anubis Fitness",
     title: "Web & Digital Designer",
-    period: "2026 — PRESENT",
+    period: "JAN 2026 — OCT 2026",
     detail:
       "Redesigned and rebuilt the gym web platform in WordPress + custom React & Stripe workflows (+30% active memberships in 2 months, -20% bounce rate in week 1).",
   },

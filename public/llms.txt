@@ -19,7 +19,7 @@
 
 ## Client Case Studies
 
-### 1. Anubis Fitness (Client · Fitness & Web · 2026)
+### 1. Anubis Fitness (Client · Fitness & Web · Jan 2026 – Oct 2026)
 - **URL:** /work/anubis-fitness
 - **Role:** Web & Digital Designer — design & front-end development (WordPress, React, Stripe)
 - **Impact:** +30% active memberships (100 to 140 of 150 initial cap within 2 months · Stripe & gym records); -20% homepage bounce rate in month one (Google Analytics); restored Stripe-to-WordPress Member ID sync.
